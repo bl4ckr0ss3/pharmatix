@@ -30,8 +30,9 @@ real-time 3D ASCII model spin beside the data.
 - **Interaction stack** – press `a` on drugs you take together, then `i` to list the
   interactions that exist between them.
 - **3D ASCII art renderer** – a hand-rolled software rasteriser (perspective projection,
-  z-buffer, depth-smoothed normals, Lambert shading mapped to an ASCII ramp) that renders
-  four rotating models: capsule, benzene ring, DNA helix and atom.
+  z-buffer, depth-smoothed normals, Lambert + specular shading) that renders four rotating
+  models: capsule, benzene ring, DNA helix and atom. Two output styles: dots (braille
+  halftone, 2x4 sub-cell dots per character, density encodes brightness) and scii (ramp).
 - Zero data dependencies at runtime: the dataset is embedded in the binary via `include_str!`.
 
 ## Install / run
@@ -63,6 +64,7 @@ pharmatix
 | `x` | clear the stack |
 | `m` | cycle the 3D model (capsule, benzene, helix, atom) |
 | `r` | pause / resume the 3D rotation |
+| `d` | toggle render style: braille dots / ASCII ramp |
 | `esc` | back / leave search input |
 | `q` | clear search, or quit when search is empty |
 | `ctrl+c` | quit immediately |

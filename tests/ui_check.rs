@@ -47,7 +47,9 @@ fn search_screen_shows_scene_and_list() {
     assert!(frame.contains("Warfarin"));
     assert!(frame.contains("3D VIEW"));
     assert!(
-        frame.chars().any(|c| "#%@*+=-:".contains(c)),
+        frame
+            .chars()
+            .any(|c| c >= '\u{2800}' || "#%@*+=-:".contains(c)),
         "3D ascii art should be present"
     );
 }

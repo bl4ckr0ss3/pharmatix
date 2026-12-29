@@ -107,6 +107,8 @@ fn draw_footer(frame: &mut Frame, app: &App, area: Rect) {
         Span::styled(" interactions  ", dim_style()),
         Span::styled("m", title_style()),
         Span::styled(" model  ", dim_style()),
+        Span::styled("d", title_style()),
+        Span::styled(" dots  ", dim_style()),
         Span::styled("r", title_style()),
         Span::styled(" rotate  ", dim_style()),
         Span::styled("?", title_style()),
@@ -449,7 +451,7 @@ fn draw_help(frame: &mut Frame, app: &App, area: Rect) {
     let inner = b.inner(cols[0]);
     frame.render_widget(b, cols[0]);
 
-    let rows: [(&str, &str); 13] = [
+    let rows: [(&str, &str); 14] = [
         ("/", "type to filter drugs (name, class, indication, brand)"),
         ("j / k, arrows", "move through results"),
         ("enter", "open the drug monograph"),
@@ -464,6 +466,10 @@ fn draw_help(frame: &mut Frame, app: &App, area: Rect) {
             "cycle the 3D ASCII model (capsule, benzene, helix, atom)",
         ),
         ("r", "pause / resume the 3D rotation"),
+        (
+            "d",
+            "toggle render style: braille halftone dots / ASCII ramp",
+        ),
         ("esc", "go back / leave search input"),
         ("q", "clear search, or quit when search is empty"),
         ("ctrl+c", "quit immediately"),

@@ -232,6 +232,10 @@ impl App {
                 self.scene.cycle();
                 self.status = format!("3D model: {}", self.scene.name());
             }
+            KeyCode::Char('d') => {
+                self.scene.toggle_dots();
+                self.status = format!("render style: {}", self.scene.style_name());
+            }
             KeyCode::Char('r') => {
                 self.scene.auto = !self.scene.auto;
                 self.status = if self.scene.auto {
@@ -276,6 +280,10 @@ impl App {
                 self.scene.cycle();
                 self.status = format!("3D model: {}", self.scene.name());
             }
+            KeyCode::Char('d') => {
+                self.scene.toggle_dots();
+                self.status = format!("render style: {}", self.scene.style_name());
+            }
             KeyCode::Char('r') => {
                 self.scene.auto = !self.scene.auto;
                 self.status = if self.scene.auto {
@@ -307,6 +315,10 @@ impl App {
             KeyCode::Char('m') => {
                 self.scene.cycle();
                 self.status = format!("3D model: {}", self.scene.name());
+            }
+            KeyCode::Char('d') => {
+                self.scene.toggle_dots();
+                self.status = format!("render style: {}", self.scene.style_name());
             }
             KeyCode::Char('r') => {
                 self.scene.auto = !self.scene.auto;
