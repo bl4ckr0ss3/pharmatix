@@ -1,0 +1,5598 @@
+{
+  "meta": {
+    "name": "Pharmatix",
+    "version": "1.0.0",
+    "drugs": 149,
+    "description": "Starter drug reference dataset. Educational use only - not medical advice; verify against current prescribing information."
+  },
+  "drugs": [
+    {
+      "id": "aspirin",
+      "name": "Aspirin",
+      "generic": "acetylsalicylic acid",
+      "brands": [
+        "Bayer Aspirin",
+        "Ecotrin"
+      ],
+      "class": "NSAID / antiplatelet",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "pain",
+        "fever",
+        "secondary prevention of MI/stroke"
+      ],
+      "dosage": "75-100 mg once daily (antiplatelet); 300-900 mg every 4-6 h (pain)",
+      "side_effects": [
+        "dyspepsia",
+        "GI bleeding",
+        "tinnitus at high dose"
+      ],
+      "contraindications": [
+        "active peptic ulcer",
+        "aspirin-exacerbated respiratory disease",
+        "children with viral illness (Reye syndrome)"
+      ],
+      "interactions": [
+        "warfarin",
+        "ibuprofen",
+        "methotrexate"
+      ],
+      "pregnancy": "avoid analgesic doses; low-dose acceptable in selected patients"
+    },
+    {
+      "id": "ibuprofen",
+      "name": "Ibuprofen",
+      "generic": "ibuprofen",
+      "brands": [
+        "Advil",
+        "Nurofen",
+        "Motrin"
+      ],
+      "class": "NSAID",
+      "routes": [
+        "oral",
+        "topical"
+      ],
+      "indications": [
+        "pain",
+        "fever",
+        "inflammatory arthritis",
+        "dysmenorrhoea"
+      ],
+      "dosage": "200-400 mg every 6-8 h; max 1200 mg/day OTC, 2400 mg/day Rx",
+      "side_effects": [
+        "dyspepsia",
+        "GI ulceration",
+        "fluid retention",
+        "AKI"
+      ],
+      "contraindications": [
+        "active peptic ulcer",
+        "severe renal impairment",
+        "third trimester of pregnancy"
+      ],
+      "interactions": [
+        "aspirin",
+        "warfarin",
+        "lisinopril",
+        "furosemide"
+      ],
+      "pregnancy": "avoid in third trimester (ductus arteriosus closure, oligohydramnios)"
+    },
+    {
+      "id": "naproxen",
+      "name": "Naproxen",
+      "generic": "naproxen",
+      "brands": [
+        "Naprosyn",
+        "Aleve"
+      ],
+      "class": "NSAID",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "pain",
+        "osteoarthritis",
+        "gout",
+        "dysmenorrhoea"
+      ],
+      "dosage": "250-500 mg twice daily",
+      "side_effects": [
+        "dyspepsia",
+        "GI bleeding",
+        "fluid retention"
+      ],
+      "contraindications": [
+        "peptic ulcer disease",
+        "severe renal impairment",
+        "third trimester"
+      ],
+      "interactions": [
+        "warfarin",
+        "aspirin",
+        "lisinopril"
+      ],
+      "pregnancy": "avoid in third trimester"
+    },
+    {
+      "id": "acetaminophen",
+      "name": "Acetaminophen",
+      "generic": "paracetamol",
+      "brands": [
+        "Tylenol",
+        "Panadol"
+      ],
+      "class": "Analgesic / antipyretic",
+      "routes": [
+        "oral",
+        "rectal",
+        "IV"
+      ],
+      "indications": [
+        "pain",
+        "fever"
+      ],
+      "dosage": "500-1000 mg every 4-6 h; max 3-4 g/day (lower in liver disease/alcohol use)",
+      "side_effects": [
+        "usually well tolerated",
+        "hepatotoxicity in overdose",
+        "rash"
+      ],
+      "contraindications": [
+        "severe hepatic impairment"
+      ],
+      "interactions": [
+        "warfarin (high dose)",
+        "alcohol",
+        "isoniazid"
+      ],
+      "pregnancy": "preferred analgesic/antipyretic"
+    },
+    {
+      "id": "celecoxib",
+      "name": "Celecoxib",
+      "generic": "celecoxib",
+      "brands": [
+        "Celebrex"
+      ],
+      "class": "COX-2 selective NSAID",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "osteoarthritis",
+        "rheumatoid arthritis",
+        "pain"
+      ],
+      "dosage": "200 mg once daily or 100 mg twice daily",
+      "side_effects": [
+        "dyspepsia",
+        "hypertension",
+        "oedema",
+        "increased CV risk"
+      ],
+      "contraindications": [
+        "sulfonamide allergy",
+        "established CV disease",
+        "severe renal impairment"
+      ],
+      "interactions": [
+        "warfarin",
+        "lisinopril",
+        "fluconazole"
+      ],
+      "pregnancy": "avoid in third trimester"
+    },
+    {
+      "id": "diclofenac",
+      "name": "Diclofenac",
+      "generic": "diclofenac",
+      "brands": [
+        "Voltaren",
+        "Cataflam"
+      ],
+      "class": "NSAID",
+      "routes": [
+        "oral",
+        "topical",
+        "IM"
+      ],
+      "indications": [
+        "osteoarthritis",
+        "pain",
+        "post-operative inflammation"
+      ],
+      "dosage": "50 mg two to three times daily; topical gel 1% apply 2-4 times daily",
+      "side_effects": [
+        "dyspepsia",
+        "GI bleeding",
+        "hepatotoxicity",
+        "increased CV risk"
+      ],
+      "contraindications": [
+        "peptic ulcer disease",
+        "severe heart failure",
+        "third trimester"
+      ],
+      "interactions": [
+        "warfarin",
+        "lisinopril",
+        "methotrexate"
+      ],
+      "pregnancy": "avoid in third trimester"
+    },
+    {
+      "id": "indomethacin",
+      "name": "Indomethacin",
+      "generic": "indomethacin",
+      "brands": [
+        "Indocin"
+      ],
+      "class": "NSAID",
+      "routes": [
+        "oral",
+        "rectal"
+      ],
+      "indications": [
+        "gout",
+        "ankylosing spondylitis",
+        "acute pericarditis",
+        "patent ductus arteriosus closure"
+      ],
+      "dosage": "25-50 mg two to three times daily",
+      "side_effects": [
+        "GI intolerance",
+        "headache",
+        "dizziness",
+        "renal impairment"
+      ],
+      "contraindications": [
+        "peptic ulcer",
+        "severe renal impairment",
+        "third trimester"
+      ],
+      "interactions": [
+        "warfarin",
+        "lisinopril",
+        "furosemide"
+      ],
+      "pregnancy": "avoid in third trimester"
+    },
+    {
+      "id": "meloxicam",
+      "name": "Meloxicam",
+      "generic": "meloxicam",
+      "brands": [
+        "Mobic"
+      ],
+      "class": "NSAID (preferential COX-2)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "osteoarthritis",
+        "rheumatoid arthritis"
+      ],
+      "dosage": "7.5-15 mg once daily",
+      "side_effects": [
+        "dyspepsia",
+        "oedema",
+        "GI bleeding"
+      ],
+      "contraindications": [
+        "peptic ulcer disease",
+        "severe renal impairment",
+        "third trimester"
+      ],
+      "interactions": [
+        "warfarin",
+        "lisinopril",
+        "lithium"
+      ],
+      "pregnancy": "avoid in third trimester"
+    },
+    {
+      "id": "morphine",
+      "name": "Morphine",
+      "generic": "morphine sulfate",
+      "brands": [
+        "MS Contin",
+        "Oramorph"
+      ],
+      "class": "Opioid analgesic",
+      "routes": [
+        "oral",
+        "IV",
+        "SC",
+        "IM"
+      ],
+      "indications": [
+        "severe acute pain",
+        "cancer pain",
+        "palliative breathlessness"
+      ],
+      "dosage": "oral 10-30 mg every 4 h (immediate release); titrate to effect",
+      "side_effects": [
+        "constipation",
+        "nausea",
+        "sedation",
+        "respiratory depression",
+        "pruritus"
+      ],
+      "contraindications": [
+        "respiratory depression",
+        "paralytic ileus",
+        "acute severe asthma"
+      ],
+      "interactions": [
+        "diazepam",
+        "gabapentin",
+        "alcohol"
+      ],
+      "pregnancy": "use with caution; neonatal withdrawal if used near term"
+    },
+    {
+      "id": "codeine",
+      "name": "Codeine",
+      "generic": "codeine phosphate",
+      "brands": [
+        "Codeine phosphate",
+        "Solpadeine (combination)"
+      ],
+      "class": "Opioid analgesic (prodrug of morphine)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "mild-moderate pain",
+        "cough",
+        "diarrhoea"
+      ],
+      "dosage": "15-60 mg every 4-6 h; max 240 mg/day",
+      "side_effects": [
+        "constipation",
+        "nausea",
+        "sedation",
+        "dependence"
+      ],
+      "contraindications": [
+        "children under 12",
+        "ultra-rapid CYP2D6 metabolisers",
+        "breastfeeding"
+      ],
+      "interactions": [
+        "morphine",
+        "diazepam",
+        "sertraline (CYP2D6)"
+      ],
+      "pregnancy": "avoid near term (neonatal respiratory depression)"
+    },
+    {
+      "id": "tramadol",
+      "name": "Tramadol",
+      "generic": "tramadol",
+      "brands": [
+        "Ultram",
+        "Tramal"
+      ],
+      "class": "Opioid analgesic (weak, mixed mechanism)",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "moderate pain"
+      ],
+      "dosage": "50-100 mg every 6-8 h; max 400 mg/day",
+      "side_effects": [
+        "nausea",
+        "dizziness",
+        "seizures",
+        "serotonin syndrome"
+      ],
+      "contraindications": [
+        "epilepsy (relative)",
+        "severe renal/hepatic impairment",
+        "MAOI use"
+      ],
+      "interactions": [
+        "sertraline",
+        "mirtazapine",
+        "warfarin"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "oxycodone",
+      "name": "Oxycodone",
+      "generic": "oxycodone",
+      "brands": [
+        "OxyContin",
+        "Percocet (combination)"
+      ],
+      "class": "Opioid analgesic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "moderate-severe pain",
+        "cancer pain"
+      ],
+      "dosage": "5-10 mg every 4-6 h oral (immediate release)",
+      "side_effects": [
+        "constipation",
+        "sedation",
+        "respiratory depression",
+        "dependence"
+      ],
+      "contraindications": [
+        "respiratory depression",
+        "paralytic ileus",
+        "severe hepatic impairment"
+      ],
+      "interactions": [
+        "diazepam",
+        "clarithromycin (CYP3A4)",
+        "alcohol"
+      ],
+      "pregnancy": "use with caution; neonatal withdrawal if used near term"
+    },
+    {
+      "id": "fentanyl",
+      "name": "Fentanyl",
+      "generic": "fentanyl",
+      "brands": [
+        "Duragesic",
+        "Durogesic"
+      ],
+      "class": "Opioid analgesic (strong)",
+      "routes": [
+        "IV",
+        "transdermal",
+        "buccal"
+      ],
+      "indications": [
+        "anaesthesia",
+        "severe chronic pain",
+        "breakthrough cancer pain"
+      ],
+      "dosage": "transdermal patch 12-100 mcg/h every 72 h; IV 1-2 mcg/kg",
+      "side_effects": [
+        "respiratory depression",
+        "bradycardia",
+        "constipation",
+        "sedation"
+      ],
+      "contraindications": [
+        "opioid-naive patients (patch)",
+        "respiratory depression"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "fluconazole",
+        "diazepam"
+      ],
+      "pregnancy": "use with caution; neonatal withdrawal if used near term"
+    },
+    {
+      "id": "methadone",
+      "name": "Methadone",
+      "generic": "methadone hydrochloride",
+      "brands": [
+        "Methadose"
+      ],
+      "class": "Opioid analgesic (long-acting)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "opioid dependence maintenance",
+        "chronic pain"
+      ],
+      "dosage": "individualised; dependence 20-40 mg/day titrated; QTc monitoring",
+      "side_effects": [
+        "QT prolongation",
+        "sedation",
+        "constipation",
+        "respiratory depression"
+      ],
+      "contraindications": [
+        "respiratory depression",
+        "severe hepatic impairment",
+        "QT prolongation"
+      ],
+      "interactions": [
+        "amiodarone",
+        "clarithromycin",
+        "diazepam"
+      ],
+      "pregnancy": "use with caution (neonatal opioid withdrawal)"
+    },
+    {
+      "id": "buprenorphine",
+      "name": "Buprenorphine",
+      "generic": "buprenorphine",
+      "brands": [
+        "Subutex",
+        "Suboxone",
+        "Butrans"
+      ],
+      "class": "Partial opioid agonist",
+      "routes": [
+        "sublingual",
+        "transdermal",
+        "IM"
+      ],
+      "indications": [
+        "opioid dependence",
+        "chronic pain"
+      ],
+      "dosage": "dependence: 4-12 mg sublingually once daily; patch 5-20 mcg/h weekly",
+      "side_effects": [
+        "nausea",
+        "headache",
+        "constipation",
+        "withdrawal in opioid-dependent patients"
+      ],
+      "contraindications": [
+        "severe respiratory depression",
+        "severe hepatic impairment"
+      ],
+      "interactions": [
+        "full opioids (precipitated withdrawal)",
+        "diazepam",
+        "clarithromycin"
+      ],
+      "pregnancy": "use with caution (neonatal withdrawal)"
+    },
+    {
+      "id": "naloxone",
+      "name": "Naloxone",
+      "generic": "naloxone hydrochloride",
+      "brands": [
+        "Narcan"
+      ],
+      "class": "Opioid antagonist",
+      "routes": [
+        "IV",
+        "IM",
+        "intranasal"
+      ],
+      "indications": [
+        "opioid overdose",
+        "opioid-induced respiratory depression"
+      ],
+      "dosage": "0.4-2 mg IV/IM repeated every 2-3 min; nasal 4 mg per spray",
+      "side_effects": [
+        "acute opioid withdrawal",
+        "agitation",
+        "tachycardia"
+      ],
+      "contraindications": [
+        "no absolute contraindications in overdose"
+      ],
+      "interactions": [
+        "opioids (reversal)",
+        "buprenorphine (partial reversal)"
+      ],
+      "pregnancy": "considered safe in overdose"
+    },
+    {
+      "id": "amoxicillin",
+      "name": "Amoxicillin",
+      "generic": "amoxicillin",
+      "brands": [
+        "Amoxil"
+      ],
+      "class": "Penicillin antibiotic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "otitis media",
+        "streptococcal pharyngitis",
+        "pneumonia",
+        "dental infection",
+        "H. pylori (combination)"
+      ],
+      "dosage": "500 mg every 8 h; higher doses (1 g three times daily) for pneumonia",
+      "side_effects": [
+        "diarrhoea",
+        "rash",
+        "hypersensitivity",
+        "C. difficile colitis"
+      ],
+      "contraindications": [
+        "penicillin allergy"
+      ],
+      "interactions": [
+        "methotrexate",
+        "warfarin (minor)",
+        "allopurinol (rash)"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "amoxicillin-clavulanate",
+      "name": "Amoxicillin/clavulanate",
+      "generic": "amoxicillin + clavulanic acid",
+      "brands": [
+        "Augmentin",
+        "Co-amoxiclav"
+      ],
+      "class": "Penicillin antibiotic + beta-lactamase inhibitor",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "surgical prophylaxis",
+        "animal/human bites",
+        "sinusitis",
+        "UTI",
+        "chest infection"
+      ],
+      "dosage": "500/125 mg every 8 h up to 875/125 mg twice daily",
+      "side_effects": [
+        "diarrhoea (common)",
+        "nausea",
+        "cholestatic jaundice",
+        "rash"
+      ],
+      "contraindications": [
+        "penicillin allergy",
+        "prior clavulanate-associated jaundice"
+      ],
+      "interactions": [
+        "methotrexate",
+        "warfarin",
+        "allopurinol"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "penicillin-v",
+      "name": "Penicillin V",
+      "generic": "phenoxymethylpenicillin",
+      "brands": [
+        "Pen-VK",
+        "Veetids"
+      ],
+      "class": "Penicillin antibiotic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "streptococcal pharyngitis",
+        "rheumatic fever prophylaxis",
+        "adult tonsillitis"
+      ],
+      "dosage": "250-500 mg every 6 h (take on empty stomach)",
+      "side_effects": [
+        "diarrhoea",
+        "rash",
+        "hypersensitivity"
+      ],
+      "contraindications": [
+        "penicillin allergy"
+      ],
+      "interactions": [
+        "methotrexate",
+        "warfarin (minor)"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "cefalexin",
+      "name": "Cefalexin",
+      "generic": "cefalexin",
+      "brands": [
+        "Keflex"
+      ],
+      "class": "First-generation cephalosporin",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "skin/soft tissue infection",
+        "UTI",
+        "pharyngitis",
+        "cellulitis"
+      ],
+      "dosage": "500 mg every 8 h (up to 1 g every 6 h in severe infection)",
+      "side_effects": [
+        "diarrhoea",
+        "rash",
+        "C. difficile colitis"
+      ],
+      "contraindications": [
+        "cephalosporin allergy",
+        "penicillin anaphylaxis"
+      ],
+      "interactions": [
+        "warfarin"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "ceftriaxone",
+      "name": "Ceftriaxone",
+      "generic": "ceftriaxone",
+      "brands": [
+        "Rocephin"
+      ],
+      "class": "Third-generation cephalosporin",
+      "routes": [
+        "IV",
+        "IM"
+      ],
+      "indications": [
+        "pneumonia",
+        "meningitis",
+        "sepsis",
+        "gonorrhoea",
+        "pyelonephritis"
+      ],
+      "dosage": "1-2 g once daily IV/IM (2 g twice daily for meningitis)",
+      "side_effects": [
+        "diarrhoea",
+        "rash",
+        "biliary pseudolithiasis",
+        "C. difficile"
+      ],
+      "contraindications": [
+        "cephalosporin allergy",
+        "neonates with hyperbilirubinaemia"
+      ],
+      "interactions": [
+        "calcium-containing IV fluids (neonates)",
+        "warfarin"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "azithromycin",
+      "name": "Azithromycin",
+      "generic": "azithromycin",
+      "brands": [
+        "Zithromax"
+      ],
+      "class": "Macrolide antibiotic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "community-acquired pneumonia",
+        "chlamydia",
+        "pertussis",
+        "sinusitis"
+      ],
+      "dosage": "500 mg once daily for 3 days or 500 mg then 250 mg daily for 4 days",
+      "side_effects": [
+        "diarrhoea",
+        "nausea",
+        "QT prolongation",
+        "hepatotoxicity"
+      ],
+      "contraindications": [
+        "macrolide allergy",
+        "severe hepatic impairment",
+        "QT prolongation history"
+      ],
+      "interactions": [
+        "amiodarone",
+        "warfarin",
+        "digoxin"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "clarithromycin",
+      "name": "Clarithromycin",
+      "generic": "clarithromycin",
+      "brands": [
+        "Klacid",
+        "Biaxin"
+      ],
+      "class": "Macrolide antibiotic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "chest infection",
+        "H. pylori (combination)",
+        "skin infection",
+        "mycobacterial infection"
+      ],
+      "dosage": "250-500 mg twice daily",
+      "side_effects": [
+        "taste disturbance",
+        "nausea",
+        "QT prolongation",
+        "liver enzyme elevation"
+      ],
+      "contraindications": [
+        "macrolide allergy",
+        "concurrent simvastatin",
+        "QT prolongation"
+      ],
+      "interactions": [
+        "simvastatin",
+        "warfarin",
+        "digoxin",
+        "apixaban",
+        "colchicine"
+      ],
+      "pregnancy": "avoid unless benefit outweighs risk"
+    },
+    {
+      "id": "doxycycline",
+      "name": "Doxycycline",
+      "generic": "doxycycline",
+      "brands": [
+        "Vibramycin",
+        "Doryx"
+      ],
+      "class": "Tetracycline antibiotic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "acne",
+        "community-acquired pneumonia",
+        "Lyme disease",
+        "chlamydia",
+        "cellulitis (MRSA cover)"
+      ],
+      "dosage": "100 mg twice daily (200 mg stat for some indications)",
+      "side_effects": [
+        "photosensitivity",
+        "oesophagitis",
+        "nausea",
+        "tooth discolouration in children"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "children under 8 (relative)",
+        "tetracycline allergy"
+      ],
+      "interactions": [
+        "calcium/iron/magnesium (chelation)",
+        "warfarin",
+        "isotretinoin (benign intracranial hypertension)"
+      ],
+      "pregnancy": "avoid (fetal tooth/bone effects)"
+    },
+    {
+      "id": "ciprofloxacin",
+      "name": "Ciprofloxacin",
+      "generic": "ciprofloxacin",
+      "brands": [
+        "Cipro"
+      ],
+      "class": "Fluoroquinolone antibiotic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "UTI/pyelonephritis",
+        "prostatitis",
+        "GI infection",
+        "pseudomonas infection"
+      ],
+      "dosage": "250-750 mg twice daily depending on indication",
+      "side_effects": [
+        "tendon rupture",
+        "QT prolongation",
+        "C. difficile",
+        "photosensitivity",
+        "seizures"
+      ],
+      "contraindications": [
+        "quinolone allergy",
+        "concurrent tizanidine",
+        "myasthenia gravis (relative)"
+      ],
+      "interactions": [
+        "tizanidine",
+        "theophylline",
+        "warfarin",
+        "calcium/iron (chelation)",
+        "amiodarone"
+      ],
+      "pregnancy": "use only if benefit outweighs risk"
+    },
+    {
+      "id": "levofloxacin",
+      "name": "Levofloxacin",
+      "generic": "levofloxacin",
+      "brands": [
+        "Levaquin",
+        "Tavanic"
+      ],
+      "class": "Fluoroquinolone antibiotic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "hospital-acquired pneumonia",
+        "pyelonephritis",
+        "sinusitis",
+        "prostatitis"
+      ],
+      "dosage": "500-750 mg once daily",
+      "side_effects": [
+        "tendinopathy",
+        "QT prolongation",
+        "confusion",
+        "dysglycaemia"
+      ],
+      "contraindications": [
+        "quinolone allergy",
+        "myasthenia gravis",
+        "QT prolongation"
+      ],
+      "interactions": [
+        "amiodarone",
+        "warfarin",
+        "theophylline",
+        "antacids/iron"
+      ],
+      "pregnancy": "use only if benefit outweighs risk"
+    },
+    {
+      "id": "metronidazole",
+      "name": "Metronidazole",
+      "generic": "metronidazole",
+      "brands": [
+        "Flagyl"
+      ],
+      "class": "Nitroimidazole antibiotic/antiprotozoal",
+      "routes": [
+        "oral",
+        "IV",
+        "vaginal",
+        "topical"
+      ],
+      "indications": [
+        "anaerobic infection",
+        "C. difficile",
+        "bacterial vaginosis",
+        "trichomoniasis",
+        "H. pylori (combination)"
+      ],
+      "dosage": "400-500 mg twice or three times daily",
+      "side_effects": [
+        "metallic taste",
+        "nausea",
+        "peripheral neuropathy (prolonged)",
+        "disulfiram-like reaction with alcohol"
+      ],
+      "contraindications": [
+        "first trimester (high dose)",
+        "alcohol during and 48 h after treatment"
+      ],
+      "interactions": [
+        "warfarin",
+        "lithium",
+        "alcohol",
+        "busulfan"
+      ],
+      "pregnancy": "avoid high-dose in first trimester"
+    },
+    {
+      "id": "clindamycin",
+      "name": "Clindamycin",
+      "generic": "clindamycin",
+      "brands": [
+        "Dalacin C",
+        "Cleocin"
+      ],
+      "class": "Lincosamide antibiotic",
+      "routes": [
+        "oral",
+        "IV",
+        "topical"
+      ],
+      "indications": [
+        "cellulitis",
+        "dental infection",
+        "MRSA skin infection",
+        "acne (topical)"
+      ],
+      "dosage": "300-600 mg every 6-8 h oral; IV 600-900 mg every 8 h",
+      "side_effects": [
+        "C. difficile colitis (high risk)",
+        "diarrhoea",
+        "rash"
+      ],
+      "contraindications": [
+        "lincomycin/clindamycin allergy",
+        "history of pseudomembranous colitis"
+      ],
+      "interactions": [
+        "erythromycin (antagonism)",
+        "warfarin",
+        "vecuronium"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "vancomycin",
+      "name": "Vancomycin",
+      "generic": "vancomycin",
+      "brands": [
+        "Vancocin"
+      ],
+      "class": "Glycopeptide antibiotic",
+      "routes": [
+        "IV",
+        "oral (C. difficile only)"
+      ],
+      "indications": [
+        "MRSA infection",
+        "endocarditis",
+        "C. difficile colitis (oral)"
+      ],
+      "dosage": "IV 15-20 mg/kg every 8-12 h with level monitoring; oral 125 mg four times daily for C. difficile",
+      "side_effects": [
+        "nephrotoxicity",
+        "infusion reaction (flushing)",
+        "ototoxicity"
+      ],
+      "contraindications": [
+        "vancomycin allergy"
+      ],
+      "interactions": [
+        "gentamicin",
+        "piperacillin-tazobactam",
+        "furosemide"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "gentamicin",
+      "name": "Gentamicin",
+      "generic": "gentamicin",
+      "brands": [
+        "Garamycin"
+      ],
+      "class": "Aminoglycoside antibiotic",
+      "routes": [
+        "IV",
+        "IM",
+        "topical"
+      ],
+      "indications": [
+        "sepsis",
+        "endocarditis",
+        "pyelonephritis",
+        "gram-negative infection"
+      ],
+      "dosage": "5-7 mg/kg once daily IV with level monitoring",
+      "side_effects": [
+        "nephrotoxicity",
+        "ototoxicity",
+        "vestibular toxicity"
+      ],
+      "contraindications": [
+        "aminoglycoside allergy",
+        "myasthenia gravis"
+      ],
+      "interactions": [
+        "vancomycin",
+        "furosemide",
+        "amphotericin-b"
+      ],
+      "pregnancy": "use with caution (fetal ototoxicity risk)"
+    },
+    {
+      "id": "nitrofurantoin",
+      "name": "Nitrofurantoin",
+      "generic": "nitrofurantoin",
+      "brands": [
+        "Macrobid",
+        "Microdantin"
+      ],
+      "class": "Nitrofuran antibiotic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "uncomplicated lower UTI",
+        "UTI prophylaxis"
+      ],
+      "dosage": "50-100 mg twice daily for 5-7 days (prophylaxis 50-100 mg at night)",
+      "side_effects": [
+        "nausea",
+        "brown urine",
+        "pulmonary toxicity (long-term)",
+        "peripheral neuropathy"
+      ],
+      "contraindications": [
+        "eGFR below 45",
+        "G6PD deficiency",
+        "term pregnancy"
+      ],
+      "interactions": [
+        "antacids (reduced absorption)",
+        "probenecid"
+      ],
+      "pregnancy": "avoid at term; acceptable in second trimester"
+    },
+    {
+      "id": "cotrimoxazole",
+      "name": "Co-trimoxazole",
+      "generic": "trimethoprim + sulfamethoxazole",
+      "brands": [
+        "Bactrim",
+        "Septrin"
+      ],
+      "class": "Folate synthesis inhibitor antibiotic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "UTI",
+        "Pneumocystis jirovecii pneumonia",
+        "skin infection",
+        "toxoplasmosis (off-label)"
+      ],
+      "dosage": "960 mg twice daily (480 mg twice daily for prophylaxis)",
+      "side_effects": [
+        "rash",
+        "hyperkalaemia",
+        "nausea",
+        "blood dyscrasias",
+        "photosensitivity"
+      ],
+      "contraindications": [
+        "sulfonamide allergy",
+        "severe renal/hepatic impairment",
+        "term pregnancy",
+        "G6PD deficiency"
+      ],
+      "interactions": [
+        "warfarin",
+        "lisinopril (hyperkalaemia)",
+        "methotrexate",
+        "phenytoin"
+      ],
+      "pregnancy": "avoid first trimester and near term"
+    },
+    {
+      "id": "linezolid",
+      "name": "Linezolid",
+      "generic": "linezolid",
+      "brands": [
+        "Zyvox"
+      ],
+      "class": "Oxazolidinone antibiotic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "MRSA pneumonia",
+        "vancomycin-resistant enterococcal infection",
+        "complicated skin infection"
+      ],
+      "dosage": "600 mg twice daily",
+      "side_effects": [
+        "myelosuppression",
+        "peripheral/optic neuropathy (prolonged)",
+        "serotonin syndrome",
+        "lactic acidosis"
+      ],
+      "contraindications": [
+        "MAOI use within 14 days",
+        "uncontrolled hypertension",
+        "phaeochromocytoma"
+      ],
+      "interactions": [
+        "sertraline",
+        "fluoxetine",
+        "venlafaxine",
+        "tramadol",
+        "warfarin"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "meropenem",
+      "name": "Meropenem",
+      "generic": "meropenem",
+      "brands": [
+        "Merrem"
+      ],
+      "class": "Carbapenem antibiotic",
+      "routes": [
+        "IV"
+      ],
+      "indications": [
+        "severe sepsis",
+        "hospital-acquired pneumonia",
+        "complicated intra-abdominal infection",
+        "meningitis"
+      ],
+      "dosage": "1-2 g every 8 h IV (dose-adjust in renal impairment)",
+      "side_effects": [
+        "diarrhoea",
+        "rash",
+        "seizures (rare)",
+        "thrombophlebitis"
+      ],
+      "contraindications": [
+        "carbapenem allergy",
+        "penicillin anaphylaxis (caution)"
+      ],
+      "interactions": [
+        "valproate (levels fall significantly)"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "fluconazole",
+      "name": "Fluconazole",
+      "generic": "fluconazole",
+      "brands": [
+        "Diflucan"
+      ],
+      "class": "Triazole antifungal",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "candida infection",
+        "cryptococcal meningitis",
+        "vaginal candidiasis",
+        "tinea (short course)"
+      ],
+      "dosage": "50-400 mg daily depending on indication; vaginal 150 mg single dose",
+      "side_effects": [
+        "nausea",
+        "headache",
+        "hepatotoxicity",
+        "QT prolongation"
+      ],
+      "contraindications": [
+        "azole allergy",
+        "concurrent quinidine",
+        "pregnancy (high dose)"
+      ],
+      "interactions": [
+        "warfarin",
+        "simvastatin",
+        "amiodarone",
+        "phenytoin",
+        "clarithromycin"
+      ],
+      "pregnancy": "avoid high-dose; single low dose acceptable"
+    },
+    {
+      "id": "itraconazole",
+      "name": "Itraconazole",
+      "generic": "itraconazole",
+      "brands": [
+        "Sporanox"
+      ],
+      "class": "Triazole antifungal",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "tinea",
+        "onychomycosis",
+        "aspergillosis",
+        "histoplasmosis"
+      ],
+      "dosage": "100-200 mg once or twice daily; take with food/acidic drink",
+      "side_effects": [
+        "nausea",
+        "hypertension",
+        "hypokalaemia",
+        "heart failure exacerbation"
+      ],
+      "contraindications": [
+        "heart failure",
+        "concurrent simvastatin/atorvastatin",
+        "pregnancy"
+      ],
+      "interactions": [
+        "simvastatin",
+        "warfarin",
+        "amiodarone",
+        "digoxin",
+        "midazolam"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "terbinafine",
+      "name": "Terbinafine",
+      "generic": "terbinafine",
+      "brands": [
+        "Lamisil"
+      ],
+      "class": "Allylamine antifungal",
+      "routes": [
+        "oral",
+        "topical"
+      ],
+      "indications": [
+        "onychomycosis",
+        "tinea pedis/corporis",
+        "tinea capitis"
+      ],
+      "dosage": "250 mg once daily (oral); topical 1% once or twice daily",
+      "side_effects": [
+        "taste loss",
+        "GI upset",
+        "hepatotoxicity (rare)",
+        "rash"
+      ],
+      "contraindications": [
+        "hepatic impairment",
+        "terbinafine allergy"
+      ],
+      "interactions": [
+        "warfarin",
+        "amitriptyline",
+        "ciclosporin"
+      ],
+      "pregnancy": "avoid (limited data)"
+    },
+    {
+      "id": "nystatin",
+      "name": "Nystatin",
+      "generic": "nystatin",
+      "brands": [
+        "Nystan",
+        "Mycostatin"
+      ],
+      "class": "Polyene antifungal (topical/oral)",
+      "routes": [
+        "oral (topical in mouth)",
+        "topical"
+      ],
+      "indications": [
+        "oral candidiasis",
+        "candida skin infection"
+      ],
+      "dosage": "oral suspension 1 mL (100,000 units) four times daily for 7-14 days; apply topically twice daily",
+      "side_effects": [
+        "minimal (not systemically absorbed)",
+        "nausea",
+        "rash"
+      ],
+      "contraindications": [
+        "nystatin allergy"
+      ],
+      "interactions": [
+        "none significant"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "amphotericin-b",
+      "name": "Amphotericin B",
+      "generic": "amphotericin B",
+      "brands": [
+        "AmBisome",
+        "Fungizone"
+      ],
+      "class": "Polyene antifungal (systemic)",
+      "routes": [
+        "IV"
+      ],
+      "indications": [
+        "invasive fungal infection",
+        "aspergillosis",
+        "candidiasis",
+        "cryptococcosis"
+      ],
+      "dosage": "3-5 mg/kg once daily IV (liposomal formulation)",
+      "side_effects": [
+        "nephrotoxicity",
+        "hypokalaemia",
+        "infusion reactions",
+        "fever/chills"
+      ],
+      "contraindications": [
+        "amphotericin allergy"
+      ],
+      "interactions": [
+        "gentamicin",
+        "furosemide",
+        "digoxin (hypokalaemia)"
+      ],
+      "pregnancy": "use when benefit outweighs risk"
+    },
+    {
+      "id": "aciclovir",
+      "name": "Aciclovir",
+      "generic": "aciclovir",
+      "brands": [
+        "Zovirax"
+      ],
+      "class": "Antiviral (nucleoside analogue)",
+      "routes": [
+        "oral",
+        "IV",
+        "topical"
+      ],
+      "indications": [
+        "herpes simplex",
+        "varicella-zoster",
+        "encephalitis (IV)"
+      ],
+      "dosage": "400 mg three times daily (herpes); 800 mg five times daily (shingles); IV 10 mg/kg every 8 h (encephalitis)",
+      "side_effects": [
+        "nausea",
+        "headache",
+        "renal impairment (IV, dehydration)",
+        "neurotoxicity"
+      ],
+      "contraindications": [
+        "aciclovir allergy",
+        "dehydration (IV)"
+      ],
+      "interactions": [
+        "methotrexate",
+        "mycophenolate",
+        "tenofovir"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "valaciclovir",
+      "name": "Valaciclovir",
+      "generic": "valaciclovir",
+      "brands": [
+        "Valtrex"
+      ],
+      "class": "Antiviral (prodrug of aciclovir)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "herpes simplex",
+        "shingles",
+        "genital herpes suppression"
+      ],
+      "dosage": "500 mg twice daily (herpes); 1 g three times daily (shingles)",
+      "side_effects": [
+        "headache",
+        "nausea",
+        "renal impairment (rare)",
+        "confusion in elderly"
+      ],
+      "contraindications": [
+        "aciclovir/valaciclovir allergy"
+      ],
+      "interactions": [
+        "methotrexate",
+        "mycophenolate",
+        "tenofovir"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "oseltamivir",
+      "name": "Oseltamivir",
+      "generic": "oseltamivir",
+      "brands": [
+        "Tamiflu"
+      ],
+      "class": "Antiviral (neuraminidase inhibitor)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "influenza treatment (within 48 h)",
+        "influenza prophylaxis"
+      ],
+      "dosage": "75 mg twice daily for 5 days (treatment); 75 mg once daily for 10 days (prophylaxis)",
+      "side_effects": [
+        "nausea",
+        "vomiting",
+        "headache",
+        "neuropsychiatric events (rare)"
+      ],
+      "contraindications": [
+        "oseltamivir allergy"
+      ],
+      "interactions": [
+        "none significant",
+        "probenecid (increases levels)"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "amlodipine",
+      "name": "Amlodipine",
+      "generic": "amlodipine",
+      "brands": [
+        "Norvasc",
+        "Istin"
+      ],
+      "class": "Dihydropyridine calcium channel blocker",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypertension",
+        "stable angina",
+        "vasospastic angina"
+      ],
+      "dosage": "5-10 mg once daily",
+      "side_effects": [
+        "ankle oedema",
+        "flushing",
+        "headache",
+        "palpitations"
+      ],
+      "contraindications": [
+        "severe aortic stenosis",
+        "cardiogenic shock"
+      ],
+      "interactions": [
+        "simvastatin (limit to 20 mg)",
+        "clarithromycin",
+        "tacrolimus"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "nifedipine",
+      "name": "Nifedipine",
+      "generic": "nifedipine",
+      "brands": [
+        "Adalat",
+        "Procardia"
+      ],
+      "class": "Dihydropyridine calcium channel blocker",
+      "routes": [
+        "oral",
+        "modified release"
+      ],
+      "indications": [
+        "hypertension",
+        "stable angina",
+        "Raynaud syndrome",
+        "preterm labour (off-label)"
+      ],
+      "dosage": "30-60 mg once daily (modified release)",
+      "side_effects": [
+        "flushing",
+        "headache",
+        "oedema",
+        "reflex tachycardia"
+      ],
+      "contraindications": [
+        "cardiogenic shock",
+        "severe aortic stenosis",
+        "post-MI unstable angina"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "simvastatin",
+        "magnesium sulfate"
+      ],
+      "pregnancy": "used for pre-eclampsia/preterm labour (modified release)"
+    },
+    {
+      "id": "lisinopril",
+      "name": "Lisinopril",
+      "generic": "lisinopril",
+      "brands": [
+        "Zestril",
+        "Prinivil"
+      ],
+      "class": "ACE inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypertension",
+        "heart failure",
+        "post-MI",
+        "diabetic nephropathy"
+      ],
+      "dosage": "10-40 mg once daily",
+      "side_effects": [
+        "dry cough",
+        "hyperkalaemia",
+        "hypotension",
+        "AKI",
+        "angioedema"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "history of angioedema",
+        "bilateral renal artery stenosis",
+        "hyperkalaemia"
+      ],
+      "interactions": [
+        "spironolactone",
+        "NSAIDs",
+        "cotrimoxazole",
+        "lithium",
+        "sacubitril"
+      ],
+      "pregnancy": "avoid (fetotoxic)"
+    },
+    {
+      "id": "enalapril",
+      "name": "Enalapril",
+      "generic": "enalapril",
+      "brands": [
+        "Vasotec",
+        "Innovace"
+      ],
+      "class": "ACE inhibitor",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "hypertension",
+        "heart failure",
+        "asymptomatic LV dysfunction"
+      ],
+      "dosage": "5-20 mg once or twice daily",
+      "side_effects": [
+        "dry cough",
+        "hyperkalaemia",
+        "hypotension",
+        "angioedema"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "angioedema history",
+        "bilateral renal artery stenosis"
+      ],
+      "interactions": [
+        "spironolactone",
+        "NSAIDs",
+        "lithium",
+        "sacubitril"
+      ],
+      "pregnancy": "avoid (fetotoxic)"
+    },
+    {
+      "id": "losartan",
+      "name": "Losartan",
+      "generic": "losartan",
+      "brands": [
+        "Cozaar"
+      ],
+      "class": "Angiotensin receptor blocker",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypertension",
+        "diabetic nephropathy",
+        "stroke risk reduction"
+      ],
+      "dosage": "50-100 mg once daily",
+      "side_effects": [
+        "hyperkalaemia",
+        "hypotension",
+        "dizziness",
+        "AKI"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "severe hepatic impairment",
+        "hyperkalaemia"
+      ],
+      "interactions": [
+        "spironolactone",
+        "NSAIDs",
+        "lithium",
+        "cotrimoxazole"
+      ],
+      "pregnancy": "avoid (fetotoxic)"
+    },
+    {
+      "id": "valsartan",
+      "name": "Valsartan",
+      "generic": "valsartan",
+      "brands": [
+        "Diovan"
+      ],
+      "class": "Angiotensin receptor blocker",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypertension",
+        "heart failure",
+        "post-MI LV dysfunction"
+      ],
+      "dosage": "80-320 mg once daily",
+      "side_effects": [
+        "hyperkalaemia",
+        "dizziness",
+        "hypotension",
+        "AKI"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "severe hepatic impairment"
+      ],
+      "interactions": [
+        "spironolactone",
+        "NSAIDs",
+        "lithium",
+        "sacubitril"
+      ],
+      "pregnancy": "avoid (fetotoxic)"
+    },
+    {
+      "id": "metoprolol",
+      "name": "Metoprolol",
+      "generic": "metoprolol tartrate/succinate",
+      "brands": [
+        "Lopressor",
+        "Betaloc",
+        "Toprol-XL"
+      ],
+      "class": "Beta-1 selective blocker",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "hypertension",
+        "angina",
+        "heart failure",
+        "post-MI",
+        "atrial fibrillation rate control"
+      ],
+      "dosage": "tartrate 25-100 mg twice daily; succinate 47.5-190 mg once daily",
+      "side_effects": [
+        "fatigue",
+        "bradycardia",
+        "hypotension",
+        "bronchospasm (high dose)",
+        "cold extremities"
+      ],
+      "contraindications": [
+        "severe bradycardia",
+        "higher-degree AV block",
+        "decompensated heart failure",
+        "cardiogenic shock"
+      ],
+      "interactions": [
+        "verapamil",
+        "diltiazem",
+        "amiodarone",
+        "clonidine (rebound hypertension)"
+      ],
+      "pregnancy": "use with caution (fetal bradycardia/growth restriction)"
+    },
+    {
+      "id": "bisoprolol",
+      "name": "Bisoprolol",
+      "generic": "bisoprolol",
+      "brands": [
+        "Concor",
+        "Zebeta"
+      ],
+      "class": "Beta-1 selective blocker",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "heart failure",
+        "hypertension",
+        "angina"
+      ],
+      "dosage": "2.5-10 mg once daily",
+      "side_effects": [
+        "fatigue",
+        "bradycardia",
+        "hypotension",
+        "dizziness"
+      ],
+      "contraindications": [
+        "severe bradycardia",
+        "AV block",
+        "decompensated heart failure",
+        "cardiogenic shock"
+      ],
+      "interactions": [
+        "verapamil",
+        "diltiazem",
+        "amiodarone"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "atenolol",
+      "name": "Atenolol",
+      "generic": "atenolol",
+      "brands": [
+        "Tenormin"
+      ],
+      "class": "Beta-1 selective blocker",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypertension",
+        "angina",
+        "post-MI",
+        "atrial fibrillation rate control"
+      ],
+      "dosage": "25-100 mg once daily",
+      "side_effects": [
+        "fatigue",
+        "bradycardia",
+        "cold extremities",
+        "bronchospasm"
+      ],
+      "contraindications": [
+        "severe bradycardia",
+        "AV block",
+        "decompensated heart failure",
+        "untreated phaeochromocytoma"
+      ],
+      "interactions": [
+        "verapamil",
+        "diltiazem",
+        "amiodarone",
+        "clonidine"
+      ],
+      "pregnancy": "use with caution (fetal growth restriction)"
+    },
+    {
+      "id": "propranolol",
+      "name": "Propranolol",
+      "generic": "propranolol",
+      "brands": [
+        "Inderal"
+      ],
+      "class": "Non-selective beta blocker",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "hypertension",
+        "angina",
+        "migraine prophylaxis",
+        "thyrotoxicosis",
+        "essential tremor",
+        "portal hypertension"
+      ],
+      "dosage": "10-40 mg two to three times daily (titrate)",
+      "side_effects": [
+        "fatigue",
+        "bradycardia",
+        "bronchospasm",
+        "nightmares",
+        "cold extremities"
+      ],
+      "contraindications": [
+        "asthma",
+        "severe bradycardia",
+        "AV block",
+        "cardiogenic shock",
+        "untreated phaeochromocytoma"
+      ],
+      "interactions": [
+        "verapamil",
+        "diltiazem",
+        "amiodarone",
+        "clonidine",
+        "insulin (masks hypoglycaemia)"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "carvedilol",
+      "name": "Carvedilol",
+      "generic": "carvedilol",
+      "brands": [
+        "Coreg",
+        "Dilatrend"
+      ],
+      "class": "Non-selective beta blocker with alpha-1 blockade",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "heart failure",
+        "hypertension",
+        "angina"
+      ],
+      "dosage": "3.125-25 mg twice daily (heart failure, titrate slowly)",
+      "side_effects": [
+        "dizziness",
+        "fatigue",
+        "bradycardia",
+        "hypotension",
+        "weight gain"
+      ],
+      "contraindications": [
+        "asthma",
+        "decompensated heart failure",
+        "severe bradycardia",
+        "AV block"
+      ],
+      "interactions": [
+        "verapamil",
+        "diltiazem",
+        "amiodarone",
+        "fluconazole"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "name": "Hydrochlorothiazide",
+      "generic": "hydrochlorothiazide",
+      "brands": [
+        "Microzide",
+        "Esidrex"
+      ],
+      "class": "Thiazide diuretic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypertension",
+        "oedema",
+        "nephrogenic diabetes insipidus"
+      ],
+      "dosage": "12.5-25 mg once daily",
+      "side_effects": [
+        "hyponatraemia",
+        "hypokalaemia",
+        "hyperuricaemia/gout",
+        "hyperglycaemia",
+        "photosensitivity"
+      ],
+      "contraindications": [
+        "severe renal impairment",
+        "sulfonamide allergy",
+        "hypokalaemia",
+        "Addison disease"
+      ],
+      "interactions": [
+        "lithium",
+        "digoxin (hypokalaemia)",
+        "NSAIDs",
+        "amiodarone"
+      ],
+      "pregnancy": "avoid (may reduce placental perfusion); not for gestational hypertension"
+    },
+    {
+      "id": "furosemide",
+      "name": "Furosemide",
+      "generic": "furosemide",
+      "brands": [
+        "Lasix"
+      ],
+      "class": "Loop diuretic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "heart failure",
+        "pulmonary oedema",
+        "oedema",
+        "hypercalcaemia"
+      ],
+      "dosage": "20-80 mg once daily oral (titrate); IV 20-40 mg",
+      "side_effects": [
+        "hypokalaemia",
+        "hyponatraemia",
+        "hypotension",
+        "ototoxicity (rapid IV)",
+        "hyperuricaemia"
+      ],
+      "contraindications": [
+        "anuria",
+        "severe hypovolaemia",
+        "sulfonamide allergy (caution)"
+      ],
+      "interactions": [
+        "digoxin (hypokalaemia)",
+        "gentamicin",
+        "lithium",
+        "NSAIDs"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "spironolactone",
+      "name": "Spironolactone",
+      "generic": "spironolactone",
+      "brands": [
+        "Aldactone"
+      ],
+      "class": "Potassium-sparing diuretic / aldosterone antagonist",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "heart failure",
+        "primary hyperaldosteronism",
+        "ascites/cirrhosis",
+        "resistant hypertension"
+      ],
+      "dosage": "25-50 mg once daily (heart failure); 100-400 mg for ascites",
+      "side_effects": [
+        "hyperkalaemia",
+        "gynaecomastia",
+        "menstrual irregularity",
+        "AKI"
+      ],
+      "contraindications": [
+        "hyperkalaemia",
+        "Addison disease",
+        "severe renal impairment",
+        "concurrent eplerenone"
+      ],
+      "interactions": [
+        "lisinopril",
+        "losartan",
+        "NSAIDs",
+        "cotrimoxazole",
+        "digoxin"
+      ],
+      "pregnancy": "use with caution (antiandrogenic effects)"
+    },
+    {
+      "id": "atorvastatin",
+      "name": "Atorvastatin",
+      "generic": "atorvastatin",
+      "brands": [
+        "Lipitor"
+      ],
+      "class": "Statin (HMG-CoA reductase inhibitor)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypercholesterolaemia",
+        "cardiovascular primary/secondary prevention"
+      ],
+      "dosage": "10-80 mg once daily",
+      "side_effects": [
+        "myalgia",
+        "elevated transaminases",
+        "rhabdomyolysis (rare)",
+        "new-onset diabetes"
+      ],
+      "contraindications": [
+        "active liver disease",
+        "pregnancy",
+        "breastfeeding"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "itraconazole",
+        "ciclosporin",
+        "gemfibrozil",
+        "amiodarone"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "simvastatin",
+      "name": "Simvastatin",
+      "generic": "simvastatin",
+      "brands": [
+        "Zocor"
+      ],
+      "class": "Statin (HMG-CoA reductase inhibitor)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypercholesterolaemia",
+        "cardiovascular prevention"
+      ],
+      "dosage": "10-40 mg once daily at night (max 40 mg; 20 mg with amlodipine)",
+      "side_effects": [
+        "myalgia",
+        "rhabdomyolysis (higher risk than other statins)",
+        "elevated transaminases"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "active liver disease",
+        "concurrent strong CYP3A4 inhibitors"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "itraconazole",
+        "amlodipine",
+        "amiodarone",
+        "ciclosporin",
+        "grapefruit juice"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "rosuvastatin",
+      "name": "Rosuvastatin",
+      "generic": "rosuvastatin",
+      "brands": [
+        "Crestor"
+      ],
+      "class": "Statin (HMG-CoA reductase inhibitor)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hypercholesterolaemia",
+        "cardiovascular prevention"
+      ],
+      "dosage": "5-20 mg once daily (up to 40 mg in selected patients)",
+      "side_effects": [
+        "myalgia",
+        "elevated transaminases",
+        "proteinuria (high dose)",
+        "rhabdomyolysis (rare)"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "active liver disease",
+        "severe renal impairment (high dose)"
+      ],
+      "interactions": [
+        "ciclosporin",
+        "gemfibrozil",
+        "warfarin",
+        "antacids"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "warfarin",
+      "name": "Warfarin",
+      "generic": "warfarin",
+      "brands": [
+        "Coumadin",
+        "Marevan"
+      ],
+      "class": "Vitamin K antagonist anticoagulant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "atrial fibrillation",
+        "DVT/PE treatment and prophylaxis",
+        "mechanical heart valves"
+      ],
+      "dosage": "individualised based on INR (target 2.0-3.0 typically); usual 2-10 mg daily",
+      "side_effects": [
+        "bleeding",
+        "bruising",
+        "skin necrosis (rare)",
+        "teratogenicity"
+      ],
+      "contraindications": [
+        "pregnancy (first trimester, near term)",
+        "active bleeding",
+        "severe hepatic impairment",
+        "recent CNS haemorrhage"
+      ],
+      "interactions": [
+        "aspirin",
+        "NSAIDs",
+        "clarithromycin",
+        "fluconazole",
+        "amiodarone",
+        "metronidazole",
+        "cotrimoxazole"
+      ],
+      "pregnancy": "avoid (teratogenic); switch to heparin"
+    },
+    {
+      "id": "apixaban",
+      "name": "Apixaban",
+      "generic": "apixaban",
+      "brands": [
+        "Eliquis"
+      ],
+      "class": "Direct factor Xa inhibitor (DOAC)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "non-valvular atrial fibrillation",
+        "DVT/PE treatment",
+        "VTE prophylaxis"
+      ],
+      "dosage": "5 mg twice daily (2.5 mg twice daily if age 80+, weight 60 kg or less, or eGFR 15-29)",
+      "side_effects": [
+        "bleeding",
+        "anaemia",
+        "nausea"
+      ],
+      "contraindications": [
+        "active bleeding",
+        "severe hepatic impairment with coagulopathy",
+        "mechanical heart valve"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "itraconazole",
+        "carbamazepine",
+        "phenytoin",
+        "rifampicin",
+        "NSAIDs"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "rivaroxaban",
+      "name": "Rivaroxaban",
+      "generic": "rivaroxaban",
+      "brands": [
+        "Xarelto"
+      ],
+      "class": "Direct factor Xa inhibitor (DOAC)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "non-valvular atrial fibrillation",
+        "DVT/PE treatment",
+        "VTE prophylaxis after surgery"
+      ],
+      "dosage": "20 mg once daily with food (AF); 15 mg twice daily for 3 weeks then 20 mg daily (VTE)",
+      "side_effects": [
+        "bleeding",
+        "anaemia",
+        "GI upset"
+      ],
+      "contraindications": [
+        "active bleeding",
+        "severe hepatic impairment with coagulopathy",
+        "antiphospholipid syndrome"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "itraconazole",
+        "carbamazepine",
+        "phenytoin",
+        "rifampicin",
+        "NSAIDs"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "clopidogrel",
+      "name": "Clopidogrel",
+      "generic": "clopidogrel",
+      "brands": [
+        "Plavix"
+      ],
+      "class": "P2Y12 antiplatelet",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "ACS",
+        "post-PCI",
+        "secondary stroke prevention",
+        "peripheral arterial disease"
+      ],
+      "dosage": "75 mg once daily (300-600 mg loading dose in ACS/PCI)",
+      "side_effects": [
+        "bleeding",
+        "bruising",
+        "rash",
+        "thrombotic thrombocytopenic purpura (rare)"
+      ],
+      "contraindications": [
+        "active bleeding",
+        "severe hepatic impairment",
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "omeprazole",
+        "esomeprazole",
+        "warfarin",
+        "NSAIDs",
+        "apixaban"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "digoxin",
+      "name": "Digoxin",
+      "generic": "digoxin",
+      "brands": [
+        "Lanoxin",
+        "Digoxine"
+      ],
+      "class": "Cardiac glycoside",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "atrial fibrillation rate control",
+        "symptomatic heart failure (HFrEF)"
+      ],
+      "dosage": "125-250 mcg once daily (lower in renal impairment/elderly); monitor levels",
+      "side_effects": [
+        "nausea",
+        "visual changes (yellow-green halos)",
+        "arrhythmias",
+        "confusion"
+      ],
+      "contraindications": [
+        "ventricular fibrillation",
+        "hypertrophic obstructive cardiomyopathy",
+        "Wolff-Parkinson-White syndrome"
+      ],
+      "interactions": [
+        "amiodarone",
+        "verapamil",
+        "clarithromycin",
+        "spironolactone",
+        "furosemide (hypokalaemia)"
+      ],
+      "pregnancy": "considered safe at therapeutic doses"
+    },
+    {
+      "id": "amiodarone",
+      "name": "Amiodarone",
+      "generic": "amiodarone",
+      "brands": [
+        "Cordarone",
+        "Nexterone"
+      ],
+      "class": "Class III antiarrhythmic",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "ventricular tachycardia",
+        "atrial fibrillation rhythm control",
+        "cardiac arrest (shock-refractory VF/VT)"
+      ],
+      "dosage": "loading 200 mg three times daily for 1 week, then 200 mg once daily (maintenance)",
+      "side_effects": [
+        "thyroid dysfunction",
+        "pulmonary fibrosis",
+        "corneal deposits",
+        "hepatotoxicity",
+        "photosensitivity",
+        "bradycardia"
+      ],
+      "contraindications": [
+        "severe sinus node disease",
+        "QT prolongation",
+        "thyroid dysfunction",
+        "iodine allergy"
+      ],
+      "interactions": [
+        "warfarin",
+        "digoxin",
+        "simvastatin",
+        "beta blockers",
+        "clarithromycin",
+        "apixaban"
+      ],
+      "pregnancy": "use with caution (fetal thyroid effects)"
+    },
+    {
+      "id": "nitroglycerin",
+      "name": "Nitroglycerin",
+      "generic": "glyceryl trinitrate",
+      "brands": [
+        "Nitrostat",
+        "Nitrolingual"
+      ],
+      "class": "Nitrate vasodilator",
+      "routes": [
+        "sublingual",
+        "spray",
+        "transdermal",
+        "IV"
+      ],
+      "indications": [
+        "angina pectoris",
+        "acute coronary syndrome",
+        "acute heart failure (IV)",
+        "anal fissure (topical)"
+      ],
+      "dosage": "sublingual 0.4-0.8 mg at onset of angina, repeat after 5 min (max 3 doses)",
+      "side_effects": [
+        "headache",
+        "flushing",
+        "hypotension",
+        "reflex tachycardia"
+      ],
+      "contraindications": [
+        "PDE5 inhibitor use within 24-48 h",
+        "severe aortic stenosis",
+        "right ventricular infarction",
+        "hypotension"
+      ],
+      "interactions": [
+        "sildenafil",
+        "tadalafil",
+        "beta blockers (hypotension)"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "diltiazem",
+      "name": "Diltiazem",
+      "generic": "diltiazem",
+      "brands": [
+        "Cardizem",
+        "Tildiem"
+      ],
+      "class": "Non-dihydropyridine calcium channel blocker",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "atrial fibrillation rate control",
+        "angina",
+        "hypertension",
+        "supraventricular tachycardia (IV)"
+      ],
+      "dosage": "120-360 mg once daily (modified release); IV 0.25 mg/kg for SVT",
+      "side_effects": [
+        "bradycardia",
+        "hypotension",
+        "constipation",
+        "ankle oedema",
+        "AV block"
+      ],
+      "contraindications": [
+        "heart failure with reduced EF",
+        "severe bradycardia",
+        "second/third-degree AV block",
+        "WPW with AF"
+      ],
+      "interactions": [
+        "beta blockers",
+        "simvastatin",
+        "digoxin",
+        "ciclosporin"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "verapamil",
+      "name": "Verapamil",
+      "generic": "verapamil",
+      "brands": [
+        "Isoptin",
+        "Calan"
+      ],
+      "class": "Non-dihydropyridine calcium channel blocker",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "hypertension",
+        "angina",
+        "atrial fibrillation rate control",
+        "SVT",
+        "cluster headache prophylaxis"
+      ],
+      "dosage": "80-120 mg two to three times daily (immediate) or 120-360 mg daily (modified release)",
+      "side_effects": [
+        "constipation",
+        "bradycardia",
+        "hypotension",
+        "ankle oedema",
+        "AV block"
+      ],
+      "contraindications": [
+        "heart failure with reduced EF",
+        "severe bradycardia",
+        "AV block",
+        "WPW with AF"
+      ],
+      "interactions": [
+        "beta blockers",
+        "digoxin",
+        "simvastatin",
+        "carbamazepine",
+        "ciclosporin"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "metformin",
+      "name": "Metformin",
+      "generic": "metformin",
+      "brands": [
+        "Glucophage",
+        "Fortamet"
+      ],
+      "class": "Biguanide antidiabetic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "type 2 diabetes",
+        "polycystic ovary syndrome (off-label)"
+      ],
+      "dosage": "500 mg once or twice daily, titrate up to 2 g/day in divided doses",
+      "side_effects": [
+        "GI upset (nausea, diarrhoea)",
+        "lactic acidosis (rare, in renal impairment)",
+        "vitamin B12 deficiency"
+      ],
+      "contraindications": [
+        "eGFR below 30",
+        "acute heart failure/sepsis/hypoxia",
+        "severe hepatic impairment",
+        "alcohol misuse"
+      ],
+      "interactions": [
+        "contrast media (hold peri-procedure)",
+        "alcohol",
+        "cimetidine"
+      ],
+      "pregnancy": "used in gestational diabetes (off-label) and PCOS; considered safe"
+    },
+    {
+      "id": "insulin-glargine",
+      "name": "Insulin glargine",
+      "generic": "insulin glargine",
+      "brands": [
+        "Lantus",
+        "Toujeo",
+        "Basaglar"
+      ],
+      "class": "Long-acting basal insulin",
+      "routes": [
+        "SC"
+      ],
+      "indications": [
+        "type 1 diabetes",
+        "type 2 diabetes"
+      ],
+      "dosage": "individualised once daily SC; start 10 units or 0.2 units/kg/day, titrate to fasting glucose",
+      "side_effects": [
+        "hypoglycaemia",
+        "weight gain",
+        "injection-site reactions",
+        "lipodystrophy"
+      ],
+      "contraindications": [
+        "hypoglycaemia",
+        "insulin allergy"
+      ],
+      "interactions": [
+        "beta blockers (mask hypoglycaemia)",
+        "corticosteroids (raise glucose)",
+        "sulfonylureas (additive)"
+      ],
+      "pregnancy": "safe; insulin of choice in pregnancy"
+    },
+    {
+      "id": "insulin-aspart",
+      "name": "Insulin aspart",
+      "generic": "insulin aspart",
+      "brands": [
+        "NovoRapid",
+        "NovoLog"
+      ],
+      "class": "Rapid-acting insulin",
+      "routes": [
+        "SC",
+        "IV"
+      ],
+      "indications": [
+        "type 1 diabetes",
+        "type 2 diabetes (mealtime)"
+      ],
+      "dosage": "individualised, given 5-10 min before meals",
+      "side_effects": [
+        "hypoglycaemia",
+        "weight gain",
+        "injection-site reactions",
+        "hypokalaemia"
+      ],
+      "contraindications": [
+        "hypoglycaemia",
+        "insulin allergy"
+      ],
+      "interactions": [
+        "beta blockers",
+        "corticosteroids",
+        "sulfonylureas"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "gliclazide",
+      "name": "Gliclazide",
+      "generic": "gliclazide",
+      "brands": [
+        "Diamicron"
+      ],
+      "class": "Sulfonylurea",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "type 2 diabetes"
+      ],
+      "dosage": "30-120 mg once daily (modified release) with breakfast",
+      "side_effects": [
+        "hypoglycaemia",
+        "weight gain",
+        "GI upset",
+        "skin reactions"
+      ],
+      "contraindications": [
+        "type 1 diabetes",
+        "severe renal/hepatic impairment",
+        "sulfonamide allergy",
+        "ketoacidosis"
+      ],
+      "interactions": [
+        "beta blockers (mask hypoglycaemia)",
+        "fluconazole",
+        "cotrimoxazole",
+        "alcohol"
+      ],
+      "pregnancy": "use with caution (switch to insulin)"
+    },
+    {
+      "id": "sitagliptin",
+      "name": "Sitagliptin",
+      "generic": "sitagliptin",
+      "brands": [
+        "Januvia"
+      ],
+      "class": "DPP-4 inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "type 2 diabetes"
+      ],
+      "dosage": "100 mg once daily (dose-adjust in renal impairment)",
+      "side_effects": [
+        "headache",
+        "nasopharyngitis",
+        "pancreatitis (rare)",
+        "arthralgia"
+      ],
+      "contraindications": [
+        "type 1 diabetes",
+        "diabetic ketoacidosis"
+      ],
+      "interactions": [
+        "insulin/sulfonylureas (hypoglycaemia risk)",
+        "digoxin (minor)"
+      ],
+      "pregnancy": "avoid (limited data)"
+    },
+    {
+      "id": "empagliflozin",
+      "name": "Empagliflozin",
+      "generic": "empagliflozin",
+      "brands": [
+        "Jardiance"
+      ],
+      "class": "SGLT2 inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "type 2 diabetes",
+        "heart failure",
+        "chronic kidney disease"
+      ],
+      "dosage": "10-25 mg once daily",
+      "side_effects": [
+        "genital mycotic infection",
+        "UTI",
+        "volume depletion",
+        "euglycaemic ketoacidosis",
+        "Fournier gangrene (rare)"
+      ],
+      "contraindications": [
+        "type 1 diabetes (DKA risk)",
+        "severe renal impairment (glycaemic use)",
+        "recurrent genital infections"
+      ],
+      "interactions": [
+        "diuretics (volume depletion)",
+        "insulin/sulfonylureas"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "dapagliflozin",
+      "name": "Dapagliflozin",
+      "generic": "dapagliflozin",
+      "brands": [
+        "Forxiga",
+        "Farxiga"
+      ],
+      "class": "SGLT2 inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "type 2 diabetes",
+        "heart failure",
+        "chronic kidney disease"
+      ],
+      "dosage": "10 mg once daily",
+      "side_effects": [
+        "genital mycotic infection",
+        "UTI",
+        "polyuria",
+        "euglycaemic ketoacidosis"
+      ],
+      "contraindications": [
+        "type 1 diabetes",
+        "hypotension",
+        "recurrent genital infections"
+      ],
+      "interactions": [
+        "diuretics",
+        "insulin/sulfonylureas"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "liraglutide",
+      "name": "Liraglutide",
+      "generic": "liraglutide",
+      "brands": [
+        "Victoza",
+        "Saxenda"
+      ],
+      "class": "GLP-1 receptor agonist",
+      "routes": [
+        "SC"
+      ],
+      "indications": [
+        "type 2 diabetes",
+        "obesity/weight management"
+      ],
+      "dosage": "0.6 mg once daily for 1 week then 1.2-1.8 mg daily (diabetes); 3 mg daily (obesity)",
+      "side_effects": [
+        "nausea",
+        "vomiting",
+        "diarrhoea",
+        "gallstones",
+        "pancreatitis (rare)"
+      ],
+      "contraindications": [
+        "personal/family history of MEN2 or medullary thyroid carcinoma",
+        "gastroparesis"
+      ],
+      "interactions": [
+        "insulin/sulfonylureas (hypoglycaemia)",
+        "delayed gastric emptying effects on oral drugs"
+      ],
+      "pregnancy": "avoid (discontinue before pregnancy)"
+    },
+    {
+      "id": "semaglutide",
+      "name": "Semaglutide",
+      "generic": "semaglutide",
+      "brands": [
+        "Ozempic",
+        "Wegovy",
+        "Rybelsus"
+      ],
+      "class": "GLP-1 receptor agonist",
+      "routes": [
+        "SC",
+        "oral"
+      ],
+      "indications": [
+        "type 2 diabetes",
+        "obesity/weight management",
+        "cardiovascular risk reduction"
+      ],
+      "dosage": "0.25 mg weekly SC for 4 weeks then 0.5-2 mg weekly; oral 3-14 mg daily",
+      "side_effects": [
+        "nausea",
+        "vomiting",
+        "diarrhoea",
+        "constipation",
+        "gallstones",
+        "pancreatitis (rare)"
+      ],
+      "contraindications": [
+        "personal/family history of MEN2 or medullary thyroid carcinoma",
+        "diabetic ketoacidosis"
+      ],
+      "interactions": [
+        "insulin/sulfonylureas (hypoglycaemia)",
+        "delayed gastric emptying effects on oral drugs"
+      ],
+      "pregnancy": "avoid (discontinue before pregnancy)"
+    },
+    {
+      "id": "levothyroxine",
+      "name": "Levothyroxine",
+      "generic": "levothyroxine sodium",
+      "brands": [
+        "Levoxyl",
+        "Synthroid",
+        "Eltroxin"
+      ],
+      "class": "Thyroid hormone replacement",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "hypothyroidism",
+        "goitre",
+        "thyroid cancer TSH suppression"
+      ],
+      "dosage": "1.6 mcg/kg/day (lower 25-50 mcg in elderly/CV disease); take on empty stomach",
+      "side_effects": [
+        "palpitations",
+        "tremor",
+        "weight loss",
+        "arrhythmias (over-replacement)"
+      ],
+      "contraindications": [
+        "untreated thyrotoxicosis",
+        "acute MI/myocarditis",
+        "untreated adrenal insufficiency"
+      ],
+      "interactions": [
+        "calcium/iron (reduced absorption)",
+        "warfarin",
+        "proton pump inhibitors",
+        "amiodarone",
+        "carbamazepine"
+      ],
+      "pregnancy": "required; dose usually increases 25-50% in pregnancy"
+    },
+    {
+      "id": "methimazole",
+      "name": "Methimazole",
+      "generic": "methimazole (thiamazole)",
+      "brands": [
+        "Tapazole",
+        "Thyrozol"
+      ],
+      "class": "Antithyroid thionamide",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "hyperthyroidism/Graves disease",
+        "thyroid storm (with beta blocker)"
+      ],
+      "dosage": "10-30 mg daily (divided); maintenance 5-10 mg daily",
+      "side_effects": [
+        "rash",
+        "agranulocytosis (rare)",
+        "hepatotoxicity",
+        "arthralgia"
+      ],
+      "contraindications": [
+        "prior agranulocytosis",
+        "severe hepatic impairment",
+        "first trimester (use PTU)"
+      ],
+      "interactions": [
+        "warfarin (reduced effect)",
+        "digoxin",
+        "lithium",
+        "beta blockers"
+      ],
+      "pregnancy": "avoid in first trimester (use propylthiouracil)"
+    },
+    {
+      "id": "salbutamol",
+      "name": "Salbutamol",
+      "generic": "salbutamol (albuterol)",
+      "brands": [
+        "Ventolin",
+        "ProAir"
+      ],
+      "class": "Short-acting beta-2 agonist",
+      "routes": [
+        "inhaled",
+        "oral",
+        "IV/neb"
+      ],
+      "indications": [
+        "asthma relief",
+        "COPD",
+        "exercise-induced bronchoconstriction",
+        "hyperkalaemia (neb/IV)"
+      ],
+      "dosage": "1-2 puffs (100 mcg/puff) up to 4-6 times daily as needed",
+      "side_effects": [
+        "tremor",
+        "palpitations",
+        "tachycardia",
+        "hypokalaemia (high dose)"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "beta blockers (antagonism)",
+        "theophylline (additive)",
+        "diuretics (hypokalaemia)"
+      ],
+      "pregnancy": "safe (inhaled)"
+    },
+    {
+      "id": "salmeterol",
+      "name": "Salmeterol",
+      "generic": "salmeterol",
+      "brands": [
+        "Serevent",
+        "Seretide (combination)"
+      ],
+      "class": "Long-acting beta-2 agonist",
+      "routes": [
+        "inhaled"
+      ],
+      "indications": [
+        "asthma maintenance (with inhaled steroid)",
+        "COPD"
+      ],
+      "dosage": "50 mcg twice daily (with an inhaled corticosteroid in asthma)",
+      "side_effects": [
+        "tremor",
+        "palpitations",
+        "headache",
+        "hypokalaemia"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "not for monotherapy in asthma"
+      ],
+      "interactions": [
+        "beta blockers",
+        "theophylline",
+        "diuretics"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "ipratropium",
+      "name": "Ipratropium",
+      "generic": "ipratropium bromide",
+      "brands": [
+        "Atrovent"
+      ],
+      "class": "Short-acting muscarinic antagonist",
+      "routes": [
+        "inhaled",
+        "nasal spray"
+      ],
+      "indications": [
+        "COPD",
+        "acute asthma exacerbation",
+        "rhinorrhoea"
+      ],
+      "dosage": "2 puffs four times daily (COPD); neb 250-500 mcg four times daily",
+      "side_effects": [
+        "dry mouth",
+        "cough",
+        "headache",
+        "urinary retention (rare)"
+      ],
+      "contraindications": [
+        "hypersensitivity to atropine derivatives",
+        "angle-closure glaucoma (caution with nebuliser)"
+      ],
+      "interactions": [
+        "other anticholinergics (additive)"
+      ],
+      "pregnancy": "considered safe (inhaled)"
+    },
+    {
+      "id": "tiotropium",
+      "name": "Tiotropium",
+      "generic": "tiotropium bromide",
+      "brands": [
+        "Spiriva"
+      ],
+      "class": "Long-acting muscarinic antagonist",
+      "routes": [
+        "inhaled"
+      ],
+      "indications": [
+        "COPD maintenance",
+        "severe asthma (add-on)"
+      ],
+      "dosage": "18 mcg once daily (HandiHaler) or 5 mcg once daily (Respimat)",
+      "side_effects": [
+        "dry mouth",
+        "constipation",
+        "urinary retention",
+        "cough"
+      ],
+      "contraindications": [
+        "hypersensitivity to ipratropium/atropine derivatives"
+      ],
+      "interactions": [
+        "other anticholinergics (additive)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "fluticasone",
+      "name": "Fluticasone",
+      "generic": "fluticasone propionate",
+      "brands": [
+        "Flixotide",
+        "Flovent",
+        "Flonase (nasal)"
+      ],
+      "class": "Inhaled corticosteroid",
+      "routes": [
+        "inhaled",
+        "nasal"
+      ],
+      "indications": [
+        "asthma maintenance",
+        "COPD",
+        "allergic rhinitis (nasal)"
+      ],
+      "dosage": "inhaled 100-500 mcg twice daily; nasal 1-2 sprays per nostril once daily",
+      "side_effects": [
+        "oral candidiasis",
+        "hoarse voice",
+        "epistaxis (nasal)",
+        "growth slowing in children"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "not for acute attack relief"
+      ],
+      "interactions": [
+        "ritonavir",
+        "itraconazole (increased steroid levels)",
+        "ketoconazole"
+      ],
+      "pregnancy": "safe"
+    },
+    {
+      "id": "prednisone",
+      "name": "Prednisone",
+      "generic": "prednisone",
+      "brands": [
+        "Deltasone",
+        "Rayos"
+      ],
+      "class": "Oral corticosteroid",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "inflammation",
+        "asthma exacerbation",
+        "COPD exacerbation",
+        "vasculitis",
+        "IBD"
+      ],
+      "dosage": "5-60 mg once daily depending on indication; taper if used more than 2 weeks",
+      "side_effects": [
+        "hyperglycaemia",
+        "hypertension",
+        "osteoporosis",
+        "mood changes",
+        "immunosuppression",
+        "adrenal suppression"
+      ],
+      "contraindications": [
+        "untreated systemic infection",
+        "live vaccines during high dose"
+      ],
+      "interactions": [
+        "NSAIDs (GI ulceration)",
+        "insulin (hyperglycaemia)",
+        "warfarin",
+        "rifampicin",
+        "phenytoin"
+      ],
+      "pregnancy": "considered safe at low-moderate doses"
+    },
+    {
+      "id": "dexamethasone",
+      "name": "Dexamethasone",
+      "generic": "dexamethasone",
+      "brands": [
+        "Decadron",
+        "Dexasone"
+      ],
+      "class": "Oral/IV corticosteroid (potent, long-acting)",
+      "routes": [
+        "oral",
+        "IV",
+        "IM"
+      ],
+      "indications": [
+        "croup",
+        "cerebral oedema",
+        "severe COVID-19",
+        "chemotherapy antiemetic",
+        "adrenal insufficiency"
+      ],
+      "dosage": "0.15 mg/kg (croup single dose); 6 mg daily (COVID-19); 10-20 mg before chemo",
+      "side_effects": [
+        "hyperglycaemia",
+        "insomnia",
+        "mood changes",
+        "infection risk",
+        "adrenal suppression"
+      ],
+      "contraindications": [
+        "untreated systemic infection",
+        "live vaccines during high dose"
+      ],
+      "interactions": [
+        "insulin",
+        "NSAIDs",
+        "phenytoin",
+        "rifampicin"
+      ],
+      "pregnancy": "used for fetal lung maturity (betamethasone preferred); otherwise caution"
+    },
+    {
+      "id": "montelukast",
+      "name": "Montelukast",
+      "generic": "montelukast",
+      "brands": [
+        "Singulair"
+      ],
+      "class": "Leukotriene receptor antagonist",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "asthma maintenance",
+        "allergic rhinitis",
+        "exercise-induced bronchoconstriction"
+      ],
+      "dosage": "10 mg once daily at night (adults); 4-5 mg for children",
+      "side_effects": [
+        "headache",
+        "abdominal pain",
+        "neuropsychiatric events (mood, sleep disturbance, suicidality)"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "not for acute asthma relief"
+      ],
+      "interactions": [
+        "phenobarbital",
+        "rifampicin",
+        "gemfibrozil (increases levels)"
+      ],
+      "pregnancy": "use only if clearly needed"
+    },
+    {
+      "id": "cetirizine",
+      "name": "Cetirizine",
+      "generic": "cetirizine",
+      "brands": [
+        "Zyrtec",
+        "Reactine"
+      ],
+      "class": "Second-generation antihistamine",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "allergic rhinitis",
+        "urticaria",
+        "itch"
+      ],
+      "dosage": "10 mg once daily (5 mg if renal impairment)",
+      "side_effects": [
+        "drowsiness (mild)",
+        "dry mouth",
+        "headache",
+        "fatigue"
+      ],
+      "contraindications": [
+        "severe renal impairment (dose adjust)",
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "alcohol/sedatives (additive)",
+        "theophylline (rare)"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "loratadine",
+      "name": "Loratadine",
+      "generic": "loratadine",
+      "brands": [
+        "Claritin",
+        "Clarityn"
+      ],
+      "class": "Second-generation antihistamine",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "allergic rhinitis",
+        "urticaria"
+      ],
+      "dosage": "10 mg once daily",
+      "side_effects": [
+        "headache",
+        "dry mouth",
+        "fatigue (less sedating than cetirizine)"
+      ],
+      "contraindications": [
+        "severe hepatic impairment",
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "clarithromycin/ketoconazole (CYP3A4 inhibitors)",
+        "alcohol/sedatives (additive)"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "diphenhydramine",
+      "name": "Diphenhydramine",
+      "generic": "diphenhydramine",
+      "brands": [
+        "Benadryl"
+      ],
+      "class": "First-generation antihistamine",
+      "routes": [
+        "oral",
+        "topical",
+        "IV/IM"
+      ],
+      "indications": [
+        "allergic reactions",
+        "urticaria",
+        "motion sickness",
+        "insomnia (short-term)",
+        "anaphylaxis (adjunct)"
+      ],
+      "dosage": "25-50 mg every 4-6 h; max 300 mg/day",
+      "side_effects": [
+        "drowsiness",
+        "dry mouth",
+        "urinary retention",
+        "confusion in elderly",
+        "tachycardia"
+      ],
+      "contraindications": [
+        "narrow-angle glaucoma",
+        "prostatic hypertrophy",
+        "asthma (caution)",
+        "neonates"
+      ],
+      "interactions": [
+        "alcohol/sedatives",
+        "anticholinergics",
+        "opioids",
+        "MAOIs"
+      ],
+      "pregnancy": "considered safe (avoid near term)"
+    },
+    {
+      "id": "omeprazole",
+      "name": "Omeprazole",
+      "generic": "omeprazole",
+      "brands": [
+        "Prilosec",
+        "Losec"
+      ],
+      "class": "Proton pump inhibitor",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "GERD",
+        "peptic ulcer",
+        "H. pylori (combination)",
+        "NSAID ulcer prophylaxis",
+        "Zollinger-Ellison"
+      ],
+      "dosage": "20-40 mg once daily before breakfast",
+      "side_effects": [
+        "headache",
+        "diarrhoea",
+        "hypomagnesaemia (long-term)",
+        "C. difficile (long-term)",
+        "fracture risk (long-term)"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "concurrent nelfinavir"
+      ],
+      "interactions": [
+        "clopidogrel",
+        "warfarin",
+        "methotrexate",
+        "digoxin",
+        "calcium/iron (reduced absorption)",
+        "levothyroxine"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "pantoprazole",
+      "name": "Pantoprazole",
+      "generic": "pantoprazole",
+      "brands": [
+        "Protonix",
+        "Controloc"
+      ],
+      "class": "Proton pump inhibitor",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "GERD",
+        "peptic ulcer",
+        "GI bleeding (IV)",
+        "NSAID ulcer prophylaxis"
+      ],
+      "dosage": "20-40 mg once daily before breakfast",
+      "side_effects": [
+        "headache",
+        "diarrhoea",
+        "hypomagnesaemia (long-term)",
+        "C. difficile (long-term)"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "methotrexate",
+        "warfarin",
+        "levothyroxine",
+        "atazanavir"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "famotidine",
+      "name": "Famotidine",
+      "generic": "famotidine",
+      "brands": [
+        "Pepcid"
+      ],
+      "class": "H2 receptor antagonist",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "GERD",
+        "peptic ulcer",
+        "urticaria (off-label)"
+      ],
+      "dosage": "20-40 mg once or twice daily (dose-adjust in renal impairment)",
+      "side_effects": [
+        "headache",
+        "dizziness",
+        "constipation",
+        "confusion in elderly/renal impairment"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "atazanavir (reduced absorption)",
+        "ketoconazole",
+        "antacids"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "ondansetron",
+      "name": "Ondansetron",
+      "generic": "ondansetron",
+      "brands": [
+        "Zofran"
+      ],
+      "class": "5-HT3 antagonist antiemetic",
+      "routes": [
+        "oral",
+        "IV",
+        "IM"
+      ],
+      "indications": [
+        "nausea/vomiting (post-op, chemotherapy, radiotherapy, gastroenteritis)"
+      ],
+      "dosage": "4-8 mg every 8-12 h (oral/IV); ODT 4-8 mg",
+      "side_effects": [
+        "headache",
+        "constipation",
+        "QT prolongation",
+        "dizziness"
+      ],
+      "contraindications": [
+        "congenital long QT syndrome",
+        "concurrent apomorphine"
+      ],
+      "interactions": [
+        "apomorphine",
+        "amiodarone",
+        "tramadol",
+        "SSRIs (serotonin syndrome risk)"
+      ],
+      "pregnancy": "considered safe (commonly used for hyperemesis)"
+    },
+    {
+      "id": "metoclopramide",
+      "name": "Metoclopramide",
+      "generic": "metoclopramide",
+      "brands": [
+        "Reglan",
+        "Maxolon"
+      ],
+      "class": "Dopamine antagonist prokinetic/antiemetic",
+      "routes": [
+        "oral",
+        "IV",
+        "IM"
+      ],
+      "indications": [
+        "nausea/vomiting",
+        "gastroparesis",
+        "gastro-oesophageal reflux"
+      ],
+      "dosage": "10 mg up to three times daily (max 5 days for acute nausea; max 30 mg/day)",
+      "side_effects": [
+        "extrapyramidal effects/dystonia",
+        "restlessness",
+        "prolactin elevation",
+        "tardive dyskinesia (long-term)"
+      ],
+      "contraindications": [
+        "GI obstruction/perforation",
+        "phaeochromocytoma",
+        "Parkinson disease",
+        "prior tardive dyskinesia"
+      ],
+      "interactions": [
+        "antipsychotics (additive EPS)",
+        "tramadol",
+        "SSRIs",
+        "levodopa (antagonism)"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "loperamide",
+      "name": "Loperamide",
+      "generic": "loperamide",
+      "brands": [
+        "Imodium"
+      ],
+      "class": "Opioid antidiarrhoeal (peripheral)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "acute diarrhoea",
+        "chronic diarrhoea (e.g. IBS)"
+      ],
+      "dosage": "4 mg initially then 2 mg after each loose stool (max 16 mg/day)",
+      "side_effects": [
+        "constipation",
+        "abdominal cramps",
+        "drowsiness",
+        "QT prolongation/arrhythmia at high dose"
+      ],
+      "contraindications": [
+        "bloody diarrhoea/colitis",
+        "C. difficile colitis",
+        "children under 4",
+        "high-dose abuse"
+      ],
+      "interactions": [
+        "clarithromycin/quinidine (QT, high dose)",
+        "opioids (constipation)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "bisacodyl",
+      "name": "Bisacodyl",
+      "generic": "bisacodyl",
+      "brands": [
+        "Dulcolax"
+      ],
+      "class": "Stimulant laxative",
+      "routes": [
+        "oral",
+        "rectal"
+      ],
+      "indications": [
+        "constipation",
+        "bowel preparation"
+      ],
+      "dosage": "5-10 mg oral at night; 10 mg suppository",
+      "side_effects": [
+        "abdominal cramps",
+        "diarrhoea",
+        "electrolyte loss",
+        "melanosis coli (chronic use)"
+      ],
+      "contraindications": [
+        "intestinal obstruction",
+        "acute surgical abdomen",
+        "severe dehydration"
+      ],
+      "interactions": [
+        "diuretics (electrolyte loss)"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "lactulose",
+      "name": "Lactulose",
+      "generic": "lactulose",
+      "brands": [
+        "Duphalac",
+        "Kristalose"
+      ],
+      "class": "Osmotic laxative",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "constipation",
+        "hepatic encephalopathy"
+      ],
+      "dosage": "constipation 15-30 mL once or twice daily; encephalopathy 20-30 mL three to four times daily titrated to stools",
+      "side_effects": [
+        "bloating",
+        "flatulence",
+        "diarrhoea",
+        "electrolyte loss (high dose)"
+      ],
+      "contraindications": [
+        "galactosaemia",
+        "intestinal obstruction"
+      ],
+      "interactions": [
+        "laxatives (additive)",
+        "may reduce absorption of other oral drugs"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "mesalazine",
+      "name": "Mesalazine",
+      "generic": "mesalazine (mesalamine)",
+      "brands": [
+        "Pentasa",
+        "Asacol",
+        "Apriso"
+      ],
+      "class": "Aminosalicylate (5-ASA)",
+      "routes": [
+        "oral",
+        "rectal"
+      ],
+      "indications": [
+        "ulcerative colitis",
+        "Crohn disease"
+      ],
+      "dosage": "1.6-3.2 g daily in divided doses (oral); 1 g suppository/enema once daily (rectal)",
+      "side_effects": [
+        "diarrhoea",
+        "abdominal pain",
+        "headache",
+        "interstitial nephritis (rare)",
+        "pancreatitis (rare)"
+      ],
+      "contraindications": [
+        "salicylate hypersensitivity",
+        "severe renal impairment",
+        "active peptic ulcer"
+      ],
+      "interactions": [
+        "NSAIDs (nephrotoxicity)",
+        "warfarin (monitor)",
+        "azathioprine (additive)"
+      ],
+      "pregnancy": "considered safe"
+    },
+    {
+      "id": "sertraline",
+      "name": "Sertraline",
+      "generic": "sertraline",
+      "brands": [
+        "Zoloft",
+        "Lustral"
+      ],
+      "class": "SSRI antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "anxiety/panic disorder",
+        "OCD",
+        "PTSD",
+        "social anxiety"
+      ],
+      "dosage": "50 mg once daily, titrate to 50-200 mg daily",
+      "side_effects": [
+        "nausea",
+        "diarrhoea",
+        "insomnia",
+        "sexual dysfunction",
+        "hyponatraemia",
+        "withdrawal syndrome"
+      ],
+      "contraindications": [
+        "concurrent MAOI",
+        "pimozide use",
+        "bipolar mania history (caution)"
+      ],
+      "interactions": [
+        "tramadol",
+        "linezolid",
+        "warfarin",
+        "NSAIDs (GI bleeding)",
+        "sumatriptan",
+        "tamoxifen (CYP2D6)"
+      ],
+      "pregnancy": "use with caution (neonatal adaptation syndrome)"
+    },
+    {
+      "id": "fluoxetine",
+      "name": "Fluoxetine",
+      "generic": "fluoxetine",
+      "brands": [
+        "Prozac"
+      ],
+      "class": "SSRI antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "OCD",
+        "bulimia nervosa",
+        "panic disorder",
+        "PMDD"
+      ],
+      "dosage": "20 mg once daily (up to 60 mg)",
+      "side_effects": [
+        "nausea",
+        "insomnia",
+        "sexual dysfunction",
+        "hyponatraemia",
+        "early activation/anxiety"
+      ],
+      "contraindications": [
+        "concurrent MAOI",
+        "pimozide use",
+        "thioridazine use"
+      ],
+      "interactions": [
+        "tramadol",
+        "tamoxifen",
+        "warfarin",
+        "phenytoin",
+        "sumatriptan"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "escitalopram",
+      "name": "Escitalopram",
+      "generic": "escitalopram",
+      "brands": [
+        "Lexapro",
+        "Cipralex"
+      ],
+      "class": "SSRI antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "generalised anxiety disorder",
+        "panic disorder",
+        "OCD"
+      ],
+      "dosage": "10 mg once daily (max 20 mg; 10 mg if elderly/hepatic impairment)",
+      "side_effects": [
+        "nausea",
+        "headache",
+        "sexual dysfunction",
+        "hyponatraemia",
+        "QT prolongation"
+      ],
+      "contraindications": [
+        "concurrent MAOI",
+        "QT prolongation"
+      ],
+      "interactions": [
+        "amiodarone",
+        "tramadol",
+        "NSAIDs",
+        "warfarin",
+        "sumatriptan"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "venlafaxine",
+      "name": "Venlafaxine",
+      "generic": "venlafaxine",
+      "brands": [
+        "Effexor"
+      ],
+      "class": "SNRI antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "generalised anxiety disorder",
+        "panic disorder",
+        "hot flushes (off-label)"
+      ],
+      "dosage": "75 mg once daily (modified release), titrate up to 225 mg",
+      "side_effects": [
+        "hypertension",
+        "nausea",
+        "insomnia",
+        "sweating",
+        "sexual dysfunction",
+        "discontinuation syndrome"
+      ],
+      "contraindications": [
+        "concurrent MAOI",
+        "uncontrolled hypertension",
+        "cardiac disease (caution)"
+      ],
+      "interactions": [
+        "tramadol",
+        "linezolid",
+        "warfarin",
+        "triptans",
+        "NSAIDs"
+      ],
+      "pregnancy": "use with caution (neonatal withdrawal)"
+    },
+    {
+      "id": "duloxetine",
+      "name": "Duloxetine",
+      "generic": "duloxetine",
+      "brands": [
+        "Cymbalta"
+      ],
+      "class": "SNRI antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "diabetic neuropathic pain",
+        "fibromyalgia",
+        "generalised anxiety disorder",
+        "stress urinary incontinence"
+      ],
+      "dosage": "30 mg once daily for 1 week then 60 mg daily",
+      "side_effects": [
+        "nausea",
+        "dry mouth",
+        "constipation",
+        "hypertension",
+        "sexual dysfunction",
+        "hepatotoxicity"
+      ],
+      "contraindications": [
+        "concurrent MAOI",
+        "severe hepatic impairment",
+        "eGFR below 30",
+        "heavy alcohol use"
+      ],
+      "interactions": [
+        "tramadol",
+        "linezolid",
+        "warfarin",
+        "triptans",
+        "NSAIDs"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "bupropion",
+      "name": "Bupropion",
+      "generic": "bupropion",
+      "brands": [
+        "Wellbutrin",
+        "Zyban"
+      ],
+      "class": "NDRI antidepressant / smoking cessation aid",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "smoking cessation",
+        "ADHD (off-label)"
+      ],
+      "dosage": "150 mg once daily, increase to 300 mg daily (Zyban: 150 mg twice daily)",
+      "side_effects": [
+        "insomnia",
+        "dry mouth",
+        "agitation",
+        "seizures (dose-related)",
+        "hypertension"
+      ],
+      "contraindications": [
+        "seizure disorder",
+        "eating disorders (bulimia/anorexia)",
+        "concurrent MAOI",
+        "withdrawal from alcohol/benzodiazepines"
+      ],
+      "interactions": [
+        "MAOIs",
+        "tramadol",
+        "carbamazepine",
+        "SSRIs (seizure risk)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "mirtazapine",
+      "name": "Mirtazapine",
+      "generic": "mirtazapine",
+      "brands": [
+        "Remeron",
+        "Avanza"
+      ],
+      "class": "Noradrenergic and specific serotonergic antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "insomnia",
+        "appetite loss (off-label)"
+      ],
+      "dosage": "15-30 mg at night (up to 45 mg)",
+      "side_effects": [
+        "sedation",
+        "weight gain",
+        "increased appetite",
+        "dry mouth",
+        "restless legs"
+      ],
+      "contraindications": [
+        "concurrent MAOI",
+        "severe hepatic/renal impairment (dose adjust)"
+      ],
+      "interactions": [
+        "other sedatives",
+        "tramadol",
+        "warfarin",
+        "triptans"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "amitriptyline",
+      "name": "Amitriptyline",
+      "generic": "amitriptyline",
+      "brands": [
+        "Elavil",
+        "Endep"
+      ],
+      "class": "Tricyclic antidepressant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "depression",
+        "neuropathic pain",
+        "migraine prophylaxis",
+        "nocturnal enuresis (children)"
+      ],
+      "dosage": "10-75 mg at night (lower for pain); depression 75-150 mg daily",
+      "side_effects": [
+        "anticholinergic effects (dry mouth, constipation, urinary retention)",
+        "sedation",
+        "weight gain",
+        "QT prolongation",
+        "orthostatic hypotension"
+      ],
+      "contraindications": [
+        "recent MI",
+        "arrhythmia",
+        "concurrent MAOI",
+        "narrow-angle glaucoma",
+        "urinary retention"
+      ],
+      "interactions": [
+        "MAOIs",
+        "tramadol",
+        "SSRIs",
+        "amiodarone",
+        "terbinafine"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "diazepam",
+      "name": "Diazepam",
+      "generic": "diazepam",
+      "brands": [
+        "Valium"
+      ],
+      "class": "Benzodiazepine (long-acting)",
+      "routes": [
+        "oral",
+        "IV",
+        "rectal"
+      ],
+      "indications": [
+        "anxiety",
+        "muscle spasm",
+        "alcohol withdrawal",
+        "seizures",
+        "procedural sedation"
+      ],
+      "dosage": "2-10 mg two to four times daily (anxiety); IV 5-10 mg (seizures)",
+      "side_effects": [
+        "sedation",
+        "dependence",
+        "falls in elderly",
+        "respiratory depression (IV/with opioids)"
+      ],
+      "contraindications": [
+        "myasthenia gravis",
+        "severe respiratory insufficiency",
+        "sleep apnoea",
+        "severe hepatic impairment"
+      ],
+      "interactions": [
+        "opioids",
+        "alcohol",
+        "clozapine",
+        "cimetidine",
+        "fluconazole"
+      ],
+      "pregnancy": "avoid near term (neonatal floppy infant syndrome)"
+    },
+    {
+      "id": "lorazepam",
+      "name": "Lorazepam",
+      "generic": "lorazepam",
+      "brands": [
+        "Ativan"
+      ],
+      "class": "Benzodiazepine (short/intermediate-acting)",
+      "routes": [
+        "oral",
+        "IV",
+        "IM"
+      ],
+      "indications": [
+        "anxiety",
+        "status epilepticus",
+        "procedural sedation",
+        "alcohol withdrawal",
+        "chemotherapy antiemetic (adjunct)"
+      ],
+      "dosage": "0.5-2 mg two to three times daily; IV 4 mg for status epilepticus (repeat once)",
+      "side_effects": [
+        "sedation",
+        "dependence",
+        "ataxia",
+        "respiratory depression (IV)"
+      ],
+      "contraindications": [
+        "severe respiratory insufficiency",
+        "sleep apnoea",
+        "myasthenia gravis"
+      ],
+      "interactions": [
+        "opioids",
+        "alcohol",
+        "clozapine",
+        "valproate"
+      ],
+      "pregnancy": "use with caution (avoid near term)"
+    },
+    {
+      "id": "alprazolam",
+      "name": "Alprazolam",
+      "generic": "alprazolam",
+      "brands": [
+        "Xanax"
+      ],
+      "class": "Benzodiazepine (short-acting)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "anxiety/panic disorder",
+        "short-term anxiety"
+      ],
+      "dosage": "0.25-0.5 mg three times daily (max 4 mg/day)",
+      "side_effects": [
+        "sedation",
+        "dependence (high)",
+        "rebound anxiety",
+        "ataxia"
+      ],
+      "contraindications": [
+        "narrow-angle glaucoma",
+        "severe respiratory insufficiency",
+        "sleep apnoea"
+      ],
+      "interactions": [
+        "opioids",
+        "alcohol",
+        "clarithromycin/ketoconazole (CYP3A4)",
+        "SSRIs"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "zolpidem",
+      "name": "Zolpidem",
+      "generic": "zolpidem",
+      "brands": [
+        "Ambien",
+        "Stilnox"
+      ],
+      "class": "Non-benzodiazepine hypnotic (Z-drug)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "short-term insomnia"
+      ],
+      "dosage": "10 mg at bedtime (5 mg in elderly/women); short duration use",
+      "side_effects": [
+        "sedation",
+        "sleepwalking/complex behaviours",
+        "dependence",
+        "hangover",
+        "falls"
+      ],
+      "contraindications": [
+        "severe hepatic impairment",
+        "sleep apnoea",
+        "history of complex sleep behaviours"
+      ],
+      "interactions": [
+        "alcohol",
+        "opioids (respiratory depression)",
+        "fluconazole",
+        "clarithromycin"
+      ],
+      "pregnancy": "use with caution (avoid near term)"
+    },
+    {
+      "id": "phenytoin",
+      "name": "Phenytoin",
+      "generic": "phenytoin",
+      "brands": [
+        "Dilantin",
+        "Epanutin"
+      ],
+      "class": "Antiepileptic (sodium channel blocker)",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "focal seizures",
+        "generalised tonic-clonic seizures",
+        "status epilepticus (IV)",
+        "trigeminal neuralgia"
+      ],
+      "dosage": "loading 15-20 mg/kg IV (max 1 g); maintenance 300-400 mg/day (level monitoring required)",
+      "side_effects": [
+        "gingival hyperplasia",
+        "ataxia/nystagmus",
+        "hirsutism",
+        "osteoporosis",
+        "hypersensitivity syndrome",
+        "teratogenic"
+      ],
+      "contraindications": [
+        "sinus bradycardia",
+        "SA block",
+        "second/third-degree AV block",
+        "Adams-Stokes syndrome",
+        "porphyria"
+      ],
+      "interactions": [
+        "warfarin",
+        "carbamazepine",
+        "valproate",
+        "amiodarone",
+        "rifampicin",
+        "oral contraceptives"
+      ],
+      "pregnancy": "avoid if possible (fetal hydantoin syndrome); high-dose folic acid"
+    },
+    {
+      "id": "carbamazepine",
+      "name": "Carbamazepine",
+      "generic": "carbamazepine",
+      "brands": [
+        "Tegretol"
+      ],
+      "class": "Antiepileptic (sodium channel blocker)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "focal seizures",
+        "generalised tonic-clonic seizures",
+        "trigeminal neuralgia",
+        "bipolar mania"
+      ],
+      "dosage": "100-200 mg once or twice daily, titrate to 400-1200 mg/day in divided doses",
+      "side_effects": [
+        "diplopia",
+        "ataxia",
+        "hyponatraemia",
+        "rash/Stevens-Johnson (HLA-B*15:02)",
+        "blood dyscrasias",
+        "hepatotoxicity"
+      ],
+      "contraindications": [
+        "AV block",
+        "bone marrow suppression",
+        "porphyria",
+        "concurrent MAOI"
+      ],
+      "interactions": [
+        "many (potent CYP3A4 inducer)",
+        "warfarin",
+        "oral contraceptives",
+        "valproate",
+        "simvastatin",
+        "apixaban"
+      ],
+      "pregnancy": "avoid if possible (neural tube defects); folic acid supplementation"
+    },
+    {
+      "id": "valproate",
+      "name": "Valproate",
+      "generic": "sodium valproate / valproic acid",
+      "brands": [
+        "Depakote",
+        "Epilim",
+        "Depakene"
+      ],
+      "class": "Antiepileptic / mood stabiliser",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "generalised seizures",
+        "absence seizures",
+        "bipolar disorder",
+        "migraine prophylaxis"
+      ],
+      "dosage": "500-1000 mg daily in divided doses (titrate to 1000-2000 mg/day); level monitoring",
+      "side_effects": [
+        "weight gain",
+        "tremor",
+        "hepatotoxicity",
+        "hyperammonaemia",
+        "thrombocytopenia",
+        "teratogenic"
+      ],
+      "contraindications": [
+        "pregnancy (unless no alternative)",
+        "hepatic impairment",
+        "urea cycle disorders",
+        "women of childbearing potential (restrictions)"
+      ],
+      "interactions": [
+        "lamotrigine (rash risk)",
+        "carbamazepine",
+        "phenytoin",
+        "warfarin",
+        "aspirin"
+      ],
+      "pregnancy": "avoid (neural tube defects, neurodevelopmental effects, reduced IQ)"
+    },
+    {
+      "id": "levetiracetam",
+      "name": "Levetiracetam",
+      "generic": "levetiracetam",
+      "brands": [
+        "Keppra"
+      ],
+      "class": "Antiepileptic (SV2A ligand)",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "focal seizures",
+        "generalised tonic-clonic seizures",
+        "myoclonic seizures",
+        "status epilepticus (adjunct)"
+      ],
+      "dosage": "500 mg twice daily, titrate to 1000-3000 mg/day",
+      "side_effects": [
+        "irritability/behaviour change",
+        "drowsiness",
+        "dizziness",
+        "headache"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "few significant",
+        "carbamazepine (minor)",
+        "alcohol/sedatives (additive)"
+      ],
+      "pregnancy": "relatively safe; monitor levels in pregnancy"
+    },
+    {
+      "id": "lamotrigine",
+      "name": "Lamotrigine",
+      "generic": "lamotrigine",
+      "brands": [
+        "Lamictal"
+      ],
+      "class": "Antiepileptic (sodium channel blocker)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "focal seizures",
+        "generalised tonic-clonic seizures",
+        "bipolar depression",
+        "Lennox-Gastaut syndrome"
+      ],
+      "dosage": "25 mg daily for 2 weeks, titrate slowly to 100-200 mg/day (25-50 mg/day if with valproate)",
+      "side_effects": [
+        "rash (Stevens-Johnson syndrome)",
+        "headache",
+        "diplopia",
+        "nausea"
+      ],
+      "contraindications": [
+        "prior serious hypersensitivity to lamotrigine"
+      ],
+      "interactions": [
+        "valproate (doubles levels - halve dose)",
+        "carbamazepine",
+        "rifampicin",
+        "oral contraceptives"
+      ],
+      "pregnancy": "considered relatively safe; levels fall in pregnancy"
+    },
+    {
+      "id": "gabapentin",
+      "name": "Gabapentin",
+      "generic": "gabapentin",
+      "brands": [
+        "Neurontin"
+      ],
+      "class": "Gabapentinoid (calcium channel alpha-2-delta ligand)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "neuropathic pain",
+        "focal seizures (adjunct)",
+        "post-herpetic neuralgia"
+      ],
+      "dosage": "300 mg once daily, titrate to 900-3600 mg/day in divided doses",
+      "side_effects": [
+        "drowsiness",
+        "dizziness",
+        "weight gain",
+        "peripheral oedema",
+        "dependence/withdrawal"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "opioids (respiratory depression)",
+        "antacids",
+        "alcohol",
+        "morphine (levels)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "pregabalin",
+      "name": "Pregabalin",
+      "generic": "pregabalin",
+      "brands": [
+        "Lyrica"
+      ],
+      "class": "Gabapentinoid",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "neuropathic pain",
+        "generalised anxiety disorder",
+        "fibromyalgia",
+        "focal seizures (adjunct)"
+      ],
+      "dosage": "75 mg twice daily, titrate to 300-600 mg/day",
+      "side_effects": [
+        "dizziness",
+        "drowsiness",
+        "weight gain",
+        "oedema",
+        "dependence"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "opioids/sedatives (respiratory depression, sedation)",
+        "alcohol"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "lithium",
+      "name": "Lithium",
+      "generic": "lithium carbonate/citrate",
+      "brands": [
+        "Priadel",
+        "Eskalith",
+        "Lithobid"
+      ],
+      "class": "Mood stabiliser",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "bipolar disorder",
+        "treatment-resistant depression (augmentation)"
+      ],
+      "dosage": "400-1200 mg/day in divided doses; target serum level 0.6-1.0 mmol/L; check levels 5-7 days after changes",
+      "side_effects": [
+        "tremor",
+        "polyuria/polydipsia",
+        "hypothyroidism",
+        "weight gain",
+        "toxicity (coarse tremor, ataxia, confusion)"
+      ],
+      "contraindications": [
+        "severe renal impairment",
+        "dehydration",
+        "sodium depletion",
+        "Addison disease",
+        "first-trimester pregnancy (caution)"
+      ],
+      "interactions": [
+        "NSAIDs",
+        "lisinopril",
+        "hydrochlorothiazide",
+        "metronidazole",
+        "methyldopa"
+      ],
+      "pregnancy": "use with caution (Ebstein anomaly risk); avoid sudden discontinuation"
+    },
+    {
+      "id": "haloperidol",
+      "name": "Haloperidol",
+      "generic": "haloperidol",
+      "brands": [
+        "Haldol"
+      ],
+      "class": "Typical antipsychotic (dopamine D2 antagonist)",
+      "routes": [
+        "oral",
+        "IM",
+        "IV"
+      ],
+      "indications": [
+        "schizophrenia",
+        "acute psychosis/agitation",
+        "delirium (short-term)",
+        "Tourette syndrome"
+      ],
+      "dosage": "0.5-5 mg two to three times daily (oral); IM 2-5 mg for acute agitation",
+      "side_effects": [
+        "extrapyramidal effects",
+        "akathisia",
+        "tardive dyskinesia (long-term)",
+        "QT prolongation",
+        "hyperprolactinaemia"
+      ],
+      "contraindications": [
+        "Parkinson disease",
+        "parkinsonism",
+        "comatose states",
+        "QT prolongation"
+      ],
+      "interactions": [
+        "amiodarone",
+        "metronidazole",
+        "clarithromycin",
+        "lithium (neurotoxicity)",
+        "carbamazepine"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "risperidone",
+      "name": "Risperidone",
+      "generic": "risperidone",
+      "brands": [
+        "Risperdal"
+      ],
+      "class": "Atypical antipsychotic",
+      "routes": [
+        "oral",
+        "IM (depot)"
+      ],
+      "indications": [
+        "schizophrenia",
+        "bipolar mania",
+        "irritability in autism",
+        "psychosis in dementia (short-term)"
+      ],
+      "dosage": "1-2 mg daily, titrate to 4-6 mg/day",
+      "side_effects": [
+        "extrapyramidal effects",
+        "hyperprolactinaemia",
+        "weight gain",
+        "sedation",
+        "orthostatic hypotension"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "parkinsonian dementia (caution)"
+      ],
+      "interactions": [
+        "carbamazepine",
+        "fluconazole",
+        "lisinopril/hydrochlorothiazide (hypotension)",
+        "clozapine"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "olanzapine",
+      "name": "Olanzapine",
+      "generic": "olanzapine",
+      "brands": [
+        "Zyprexa"
+      ],
+      "class": "Atypical antipsychotic",
+      "routes": [
+        "oral",
+        "IM"
+      ],
+      "indications": [
+        "schizophrenia",
+        "bipolar mania",
+        "bipolar maintenance",
+        "chemotherapy-induced nausea (combination)"
+      ],
+      "dosage": "5-10 mg once daily, titrate to 10-20 mg/day",
+      "side_effects": [
+        "weight gain (marked)",
+        "sedation",
+        "metabolic syndrome",
+        "hyperglycaemia",
+        "hyperprolactinaemia"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "narrow-angle glaucoma (caution)"
+      ],
+      "interactions": [
+        "carbamazepine",
+        "valproate (sedation)",
+        "rifampicin",
+        "fluvoxamine (levels)",
+        "benzodiazepines (IM hypotension)"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "quetiapine",
+      "name": "Quetiapine",
+      "generic": "quetiapine",
+      "brands": [
+        "Seroquel"
+      ],
+      "class": "Atypical antipsychotic",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "schizophrenia",
+        "bipolar disorder",
+        "major depressive disorder (adjunct)",
+        "insomnia (off-label low dose)"
+      ],
+      "dosage": "25-50 mg twice daily titrated; schizophrenia 300-600 mg/day; depression 150-300 mg/day",
+      "side_effects": [
+        "sedation",
+        "weight gain",
+        "orthostatic hypotension",
+        "dry mouth",
+        "QT prolongation (high dose)",
+        "cataracts"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "concurrent strong CYP3A4 inhibitors (dose adjust)"
+      ],
+      "interactions": [
+        "ketoconazole/itraconazole (levels)",
+        "carbamazepine",
+        "lithium (additive)",
+        "antiarrhythmics"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "aripiprazole",
+      "name": "Aripiprazole",
+      "generic": "aripiprazole",
+      "brands": [
+        "Abilify"
+      ],
+      "class": "Atypical antipsychotic (partial D2 agonist)",
+      "routes": [
+        "oral",
+        "IM (depot)"
+      ],
+      "indications": [
+        "schizophrenia",
+        "bipolar mania",
+        "major depressive disorder (adjunct)",
+        "irritability in autism",
+        "Tourette syndrome"
+      ],
+      "dosage": "10-15 mg once daily (start 5 mg if bipolar/elderly)",
+      "side_effects": [
+        "akathisia",
+        "insomnia",
+        "nausea",
+        "headache",
+        "weight gain (less than others)"
+      ],
+      "contraindications": [
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "fluoxetine (levels)",
+        "carbamazepine (levels fall)",
+        "SSRIs (akathisia)"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "donepezil",
+      "name": "Donepezil",
+      "generic": "donepezil",
+      "brands": [
+        "Aricept"
+      ],
+      "class": "Acetylcholinesterase inhibitor (dementia)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "mild-to-moderate Alzheimer disease"
+      ],
+      "dosage": "5 mg at night for 4 weeks then 10 mg once daily (titrate slowly)",
+      "side_effects": [
+        "nausea",
+        "diarrhoea",
+        "insomnia",
+        "bradycardia",
+        "muscle cramps"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "sick sinus syndrome",
+        "heart block (caution)",
+        "active gastric ulcer"
+      ],
+      "interactions": [
+        "beta blockers (bradycardia)",
+        "NSAIDs (GI bleeding)",
+        "digoxin"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "levodopa-carbidopa",
+      "name": "Levodopa/carbidopa",
+      "generic": "levodopa + carbidopa",
+      "brands": [
+        "Sinemet",
+        "Duodopa"
+      ],
+      "class": "Dopaminergic antiparkinsonian",
+      "routes": [
+        "oral",
+        "intestinal gel"
+      ],
+      "indications": [
+        "Parkinson disease"
+      ],
+      "dosage": "start 100/25 mg three times daily, titrate based on response; take before meals",
+      "side_effects": [
+        "nausea",
+        "dyskinesia",
+        "orthostatic hypotension",
+        "hallucinations/confusion",
+        "wearing-off"
+      ],
+      "contraindications": [
+        "narrow-angle glaucoma",
+        "severe psychoses",
+        "use with MAOI (except rasagiline)"
+      ],
+      "interactions": [
+        "MAOIs (hypertensive crisis)",
+        "antipsychotics (dopamine blockade)",
+        "metoclopramide",
+        "iron (reduced absorption)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "sumatriptan",
+      "name": "Sumatriptan",
+      "generic": "sumatriptan",
+      "brands": [
+        "Imitrex",
+        "Imigran"
+      ],
+      "class": "Triptan (5-HT1B/1D agonist)",
+      "routes": [
+        "oral",
+        "SC",
+        "intranasal"
+      ],
+      "indications": [
+        "acute migraine",
+        "cluster headache (SC)"
+      ],
+      "dosage": "50-100 mg oral at onset (repeat after 2 h; max 300 mg/day); SC 6 mg (max 12 mg/day)",
+      "side_effects": [
+        "tingling/flushing",
+        "chest tightness",
+        "dizziness",
+        "coronary vasospasm (rare)"
+      ],
+      "contraindications": [
+        "ischaemic heart disease",
+        "uncontrolled hypertension",
+        "history of stroke/TIA",
+        "hemiplegic/basilar migraine",
+        "ergot use within 24 h"
+      ],
+      "interactions": [
+        "SSRIs/SNRIs (serotonin syndrome)",
+        "MAOIs",
+        "ergots",
+        "tramadol"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "methotrexate",
+      "name": "Methotrexate",
+      "generic": "methotrexate",
+      "brands": [
+        "Rheumatrex",
+        "Metoject"
+      ],
+      "class": "Folate antagonist antimetabolite / DMARD",
+      "routes": [
+        "oral",
+        "SC",
+        "IM",
+        "IV"
+      ],
+      "indications": [
+        "rheumatoid arthritis",
+        "psoriasis",
+        "Crohn disease",
+        "malignancy",
+        "ectopic pregnancy"
+      ],
+      "dosage": "rheumatology: 7.5-25 mg ONCE WEEKLY (plus folic acid 5 mg weekly); oncology per protocol",
+      "side_effects": [
+        "nausea",
+        "mucositis",
+        "hepatotoxicity",
+        "bone marrow suppression",
+        "pneumonitis",
+        "teratogenic"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "breastfeeding",
+        "significant hepatic/renal impairment",
+        "alcohol excess",
+        "active infection"
+      ],
+      "interactions": [
+        "NSAIDs",
+        "cotrimoxazole (marrow suppression)",
+        "trimethoprim",
+        "proton pump inhibitors",
+        "aciclovir",
+        "alcohol"
+      ],
+      "pregnancy": "contraindicated (teratogenic); stop 3+ months pre-conception"
+    },
+    {
+      "id": "allopurinol",
+      "name": "Allopurinol",
+      "generic": "allopurinol",
+      "brands": [
+        "Zyloprim"
+      ],
+      "class": "Xanthine oxidase inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "gout prevention",
+        "hyperuricaemia",
+        "tumour lysis syndrome prophylaxis"
+      ],
+      "dosage": "100-300 mg once daily (start low, titrate to urate below 360 umol/L; dose-adjust in renal impairment)",
+      "side_effects": [
+        "rash",
+        "hypersensitivity syndrome (SJS/TEN)",
+        "nausea",
+        "acute gout flare (initially)"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "acute gout attack (wait until resolved before starting)"
+      ],
+      "interactions": [
+        "azathioprine",
+        "mercaptopurine (dose reduce)",
+        "warfarin",
+        "amoxicillin (rash)",
+        "thiazides"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "colchicine",
+      "name": "Colchicine",
+      "generic": "colchicine",
+      "brands": [
+        "Colcrys",
+        "Mitigare"
+      ],
+      "class": "Anti-gout (microtubule inhibitor)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "acute gout flare",
+        "gout prophylaxis",
+        "familial Mediterranean fever",
+        "pericarditis"
+      ],
+      "dosage": "acute gout: 1 mg then 0.5 mg 1 h later (max 2 mg/day); prophylaxis 0.5 mg once or twice daily",
+      "side_effects": [
+        "diarrhoea",
+        "nausea",
+        "vomiting",
+        "myopathy",
+        "bone marrow suppression (toxicity)"
+      ],
+      "contraindications": [
+        "severe renal/hepatic impairment",
+        "concurrent strong CYP3A4/P-gp inhibitors",
+        "blood dyscrasia"
+      ],
+      "interactions": [
+        "clarithromycin",
+        "verapamil",
+        "ciclosporin",
+        "statin (myopathy)",
+        "grapefruit"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "hydroxychloroquine",
+      "name": "Hydroxychloroquine",
+      "generic": "hydroxychloroquine",
+      "brands": [
+        "Plaquenil"
+      ],
+      "class": "Antimalarial / DMARD",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "rheumatoid arthritis",
+        "systemic lupus erythematosus",
+        "malaria prophylaxis/treatment",
+        "porphyria cutanea tarda"
+      ],
+      "dosage": "200-400 mg once daily (max 5 mg/kg/day actual body weight)",
+      "side_effects": [
+        "nausea",
+        "skin pigmentation",
+        "retinopathy (long-term - annual eye exam)",
+        "QT prolongation"
+      ],
+      "contraindications": [
+        "prior retinal damage",
+        "hypersensitivity",
+        "G6PD deficiency (caution)"
+      ],
+      "interactions": [
+        "azithromycin (QT)",
+        "amiodarone",
+        "digoxin",
+        "methotrexate",
+        "antacids (absorption)"
+      ],
+      "pregnancy": "considered safe (continue in lupus/RA)"
+    },
+    {
+      "id": "azathioprine",
+      "name": "Azathioprine",
+      "generic": "azathioprine",
+      "brands": [
+        "Imuran",
+        "Azasan"
+      ],
+      "class": "Purine antimetabolite immunosuppressant",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "transplant rejection prophylaxis",
+        "IBD",
+        "rheumatoid arthritis",
+        "autoimmune hepatitis",
+        "lupus"
+      ],
+      "dosage": "1-3 mg/kg once daily (check TPMT/NUDT15 before starting)",
+      "side_effects": [
+        "bone marrow suppression",
+        "nausea",
+        "hepatotoxicity",
+        "increased infection/skin cancer risk",
+        "pancreatitis"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "TPMT deficiency (dose adjust)",
+        "severe infection",
+        "pregnancy (relative)"
+      ],
+      "interactions": [
+        "allopurinol (reduce dose to 25%)",
+        "warfarin",
+        "methotrexate",
+        "ACE inhibitors (anaemia)"
+      ],
+      "pregnancy": "use with caution (continue if needed in IBD/transplant)"
+    },
+    {
+      "id": "ciclosporin",
+      "name": "Ciclosporin",
+      "generic": "ciclosporin (cyclosporine)",
+      "brands": [
+        "Neoral",
+        "Sandimmune"
+      ],
+      "class": "Calcineurin inhibitor immunosuppressant",
+      "routes": [
+        "oral",
+        "IV"
+      ],
+      "indications": [
+        "transplant rejection prophylaxis",
+        "severe psoriasis",
+        "rheumatoid arthritis",
+        "nephrotic syndrome"
+      ],
+      "dosage": "individualised with trough level monitoring; typically 2-6 mg/kg/day divided",
+      "side_effects": [
+        "nephrotoxicity",
+        "hypertension",
+        "tremor",
+        "hirsutism",
+        "gingival hyperplasia",
+        "hyperkalaemia"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "malignancy",
+        "uncontrolled infection",
+        "severe renal impairment"
+      ],
+      "interactions": [
+        "many (CYP3A4/P-gp)",
+        "diltiazem",
+        "verapamil",
+        "clarithromycin",
+        "fluconazole",
+        "rifampicin",
+        "simvastatin",
+        "grapefruit"
+      ],
+      "pregnancy": "use with caution (continue in transplant)"
+    },
+    {
+      "id": "tacrolimus",
+      "name": "Tacrolimus",
+      "generic": "tacrolimus",
+      "brands": [
+        "Prograf",
+        "Advagraf",
+        "Protopic (topical)"
+      ],
+      "class": "Calcineurin inhibitor immunosuppressant",
+      "routes": [
+        "oral",
+        "IV",
+        "topical"
+      ],
+      "indications": [
+        "transplant rejection prophylaxis",
+        "atopic dermatitis (topical)",
+        "severe autoimmune conditions (off-label)"
+      ],
+      "dosage": "0.05-0.1 mg/kg twice daily oral (trough level monitoring required)",
+      "side_effects": [
+        "nephrotoxicity",
+        "tremor",
+        "hyperglycaemia",
+        "hypertension",
+        "hyperkalaemia",
+        "infection"
+      ],
+      "contraindications": [
+        "hypersensitivity",
+        "malignancy",
+        "uncontrolled infection"
+      ],
+      "interactions": [
+        "many (CYP3A4)",
+        "diltiazem",
+        "verapamil",
+        "clarithromycin",
+        "fluconazole",
+        "rifampicin",
+        "grapefruit"
+      ],
+      "pregnancy": "use with caution (continue in transplant)"
+    },
+    {
+      "id": "tamoxifen",
+      "name": "Tamoxifen",
+      "generic": "tamoxifen",
+      "brands": [
+        "Nolvadex"
+      ],
+      "class": "Selective oestrogen receptor modulator",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "oestrogen receptor-positive breast cancer (adjuvant/treatment)",
+        "breast cancer risk reduction",
+        "male gynaecomastia (off-label)"
+      ],
+      "dosage": "20 mg once daily for 5-10 years",
+      "side_effects": [
+        "hot flushes",
+        "VTE risk",
+        "endometrial changes/cancer",
+        "cataracts",
+        "mood changes"
+      ],
+      "contraindications": [
+        "pregnancy",
+        "history of VTE",
+        "endometrial hyperplasia/cancer"
+      ],
+      "interactions": [
+        "SSRIs (paroxetine/fluoxetine reduce activation)",
+        "warfarin",
+        "MAOIs",
+        "estradiol"
+      ],
+      "pregnancy": "contraindicated"
+    },
+    {
+      "id": "testosterone",
+      "name": "Testosterone",
+      "generic": "testosterone",
+      "brands": [
+        "Nebido",
+        "AndroGel",
+        "Testogel"
+      ],
+      "class": "Androgen",
+      "routes": [
+        "IM",
+        "transdermal gel/patch"
+      ],
+      "indications": [
+        "male hypogonadism",
+        "gender-affirming hormone therapy"
+      ],
+      "dosage": "gel 40-80 mg once daily; IM undecanoate 1000 mg every 10-14 weeks",
+      "side_effects": [
+        "erythrocytosis",
+        "acne",
+        "prostate enlargement",
+        "gynaecomastia",
+        "infertility (spermatogenesis suppression)"
+      ],
+      "contraindications": [
+        "prostate/breast cancer",
+        "polycythaemia",
+        "severe heart failure",
+        "pregnancy (gel exposure to partner)"
+      ],
+      "interactions": [
+        "warfarin",
+        "insulin (reduced effect)",
+        "corticosteroids (oedema)"
+      ],
+      "pregnancy": "not for use in pregnancy (virilisation risk)"
+    },
+    {
+      "id": "estradiol",
+      "name": "Estradiol",
+      "generic": "estradiol",
+      "brands": [
+        "Estrace",
+        "Progynova",
+        "Climara"
+      ],
+      "class": "Oestrogen",
+      "routes": [
+        "oral",
+        "transdermal",
+        "vaginal",
+        "IM"
+      ],
+      "indications": [
+        "menopausal hormone replacement",
+        "hypoestrogenism",
+        "gender-affirming hormone therapy",
+        "contraception (combined)"
+      ],
+      "dosage": "1-2 mg once daily oral; transdermal patch 50 mcg/day once weekly",
+      "side_effects": [
+        "breast tenderness",
+        "nausea",
+        "headache",
+        "VTE risk (oral)",
+        "endometrial hyperplasia (unopposed)",
+        "migraine"
+      ],
+      "contraindications": [
+        "oestrogen-dependent cancer",
+        "history of VTE",
+        "active liver disease",
+        "undiagnosed vaginal bleeding",
+        "pregnancy"
+      ],
+      "interactions": [
+        "warfarin (reduced effect)",
+        "levothyroxine",
+        "clarithromycin (levels)",
+        "rifampicin"
+      ],
+      "pregnancy": "contraindicated"
+    },
+    {
+      "id": "sildenafil",
+      "name": "Sildenafil",
+      "generic": "sildenafil",
+      "brands": [
+        "Viagra",
+        "Revatio"
+      ],
+      "class": "PDE5 inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "erectile dysfunction",
+        "pulmonary arterial hypertension (20 mg three times daily)"
+      ],
+      "dosage": "50 mg 30-60 min before sexual activity (max 100 mg/day); PAH 20 mg three times daily",
+      "side_effects": [
+        "headache",
+        "flushing",
+        "dyspepsia",
+        "dry mouth",
+        "visual disturbance (blue tint)",
+        "hypotension"
+      ],
+      "contraindications": [
+        "nitrate use",
+        "severe cardiovascular disease",
+        "recent stroke/MI",
+        "hypotension"
+      ],
+      "interactions": [
+        "nitroglycerin",
+        "alpha blockers (hypotension)",
+        "clarithromycin (levels)",
+        "riociguat"
+      ],
+      "pregnancy": "not used in pregnancy"
+    },
+    {
+      "id": "tadalafil",
+      "name": "Tadalafil",
+      "generic": "tadalafil",
+      "brands": [
+        "Cialis",
+        "Adcirca"
+      ],
+      "class": "PDE5 inhibitor (long-acting)",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "erectile dysfunction",
+        "benign prostatic hyperplasia",
+        "pulmonary arterial hypertension"
+      ],
+      "dosage": "10-20 mg before activity (or 5 mg once daily); PAH 40 mg once daily",
+      "side_effects": [
+        "headache",
+        "flushing",
+        "dyspepsia",
+        "back pain",
+        "myalgia",
+        "hypotension"
+      ],
+      "contraindications": [
+        "nitrate use",
+        "severe cardiovascular disease",
+        "recent stroke/MI",
+        "hypotension"
+      ],
+      "interactions": [
+        "nitroglycerin",
+        "alpha blockers (hypotension)",
+        "clarithromycin (levels)",
+        "riociguat"
+      ],
+      "pregnancy": "not used in pregnancy"
+    },
+    {
+      "id": "finasteride",
+      "name": "Finasteride",
+      "generic": "finasteride",
+      "brands": [
+        "Propecia",
+        "Proscar"
+      ],
+      "class": "5-alpha reductase inhibitor",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "benign prostatic hyperplasia",
+        "androgenetic alopecia",
+        "male pattern hair loss"
+      ],
+      "dosage": "1 mg once daily (alopecia); 5 mg once daily (BPH)",
+      "side_effects": [
+        "sexual dysfunction",
+        "decreased libido",
+        "gynaecomastia",
+        "depression (rare)",
+        "reduced PSA (interpret with care)"
+      ],
+      "contraindications": [
+        "pregnancy (women handling crushed tablets)",
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "few significant",
+        "CYP3A4 inhibitors (minor)"
+      ],
+      "pregnancy": "contraindicated (DHT inhibition in male fetus)"
+    },
+    {
+      "id": "tamsulosin",
+      "name": "Tamsulosin",
+      "generic": "tamsulosin",
+      "brands": [
+        "Flomax",
+        "Omnic"
+      ],
+      "class": "Alpha-1A blocker",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "benign prostatic hyperplasia (LUTS)",
+        "medical expulsive therapy for ureteric stones"
+      ],
+      "dosage": "0.4 mg once daily (max 0.8 mg); take after a meal",
+      "side_effects": [
+        "dizziness",
+        "orthostatic hypotension",
+        "abnormal ejaculation",
+        "rhinitis",
+        "intraoperative floppy iris syndrome (tell cataract surgeon)"
+      ],
+      "contraindications": [
+        "orthostatic hypotension",
+        "severe hepatic impairment"
+      ],
+      "interactions": [
+        "PDE5 inhibitors (hypotension)",
+        "other alpha blockers",
+        "verapamil",
+        "ketoconazole (CYP3A4)"
+      ],
+      "pregnancy": "not applicable"
+    },
+    {
+      "id": "oxybutynin",
+      "name": "Oxybutynin",
+      "generic": "oxybutynin",
+      "brands": [
+        "Ditropan",
+        "Lyrinel"
+      ],
+      "class": "Antimuscarinic (overactive bladder)",
+      "routes": [
+        "oral",
+        "transdermal"
+      ],
+      "indications": [
+        "overactive bladder",
+        "urge incontinence",
+        "detrusor overactivity"
+      ],
+      "dosage": "5 mg two to three times daily (immediate release); 5-10 mg once daily (extended release)",
+      "side_effects": [
+        "dry mouth",
+        "constipation",
+        "blurred vision",
+        "cognitive impairment in elderly",
+        "urinary retention"
+      ],
+      "contraindications": [
+        "urinary retention",
+        "narrow-angle glaucoma",
+        "myasthenia gravis",
+        "GI obstruction"
+      ],
+      "interactions": [
+        "other anticholinergics (additive)",
+        "CYP3A4 inhibitors (levels)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "alendronate",
+      "name": "Alendronate",
+      "generic": "alendronate",
+      "brands": [
+        "Fosamax"
+      ],
+      "class": "Bisphosphonate",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "osteoporosis prevention/treatment",
+        "Paget disease of bone",
+        "glucocorticoid-induced osteoporosis"
+      ],
+      "dosage": "10 mg once daily or 70 mg once weekly (with water, on empty stomach, stay upright 30 min)",
+      "side_effects": [
+        "dyspepsia",
+        "oesophagitis",
+        "hypocalcaemia",
+        "osteonecrosis of the jaw (rare)",
+        "atypical femoral fracture (rare)"
+      ],
+      "contraindications": [
+        "oesophageal disorders",
+        "inability to sit upright for 30 min",
+        "hypocalcaemia",
+        "severe renal impairment"
+      ],
+      "interactions": [
+        "calcium/iron/antacids (reduced absorption)",
+        "NSAIDs (GI irritation)",
+        "PPIs"
+      ],
+      "pregnancy": "avoid"
+    },
+    {
+      "id": "ferrous-sulfate",
+      "name": "Ferrous sulfate",
+      "generic": "ferrous sulfate",
+      "brands": [
+        "Feospan",
+        "Slow-Fe"
+      ],
+      "class": "Iron supplement",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "iron deficiency anaemia",
+        "iron deficiency prophylaxis"
+      ],
+      "dosage": "65 mg elemental iron (200 mg ferrous sulfate) once daily or on alternate days",
+      "side_effects": [
+        "constipation",
+        "black stools",
+        "nausea",
+        "abdominal pain",
+        "metallic taste"
+      ],
+      "contraindications": [
+        "haemochromatosis",
+        "non-iron-deficiency anaemias",
+        "paroxysmal nocturnal haemoglobinuria"
+      ],
+      "interactions": [
+        "levothyroxine",
+        "tetracyclines/quinolones (chelation)",
+        "PPIs (reduced absorption)",
+        "calcium"
+      ],
+      "pregnancy": "commonly used; safe"
+    },
+    {
+      "id": "folic-acid",
+      "name": "Folic acid",
+      "generic": "folic acid",
+      "brands": [
+        "Folic acid"
+      ],
+      "class": "Vitamin B9 supplement",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "pregnancy pre-conception supplementation",
+        "folate deficiency anaemia",
+        "methotrexate co-prescription"
+      ],
+      "dosage": "400 mcg once daily pre-conception; 5 mg daily (high-risk/methotrexate)",
+      "side_effects": [
+        "rarely GI upset",
+        "can mask B12 deficiency"
+      ],
+      "contraindications": [
+        "uncorrected vitamin B12 deficiency (masking)",
+        "hypersensitivity"
+      ],
+      "interactions": [
+        "phenytoin (levels)",
+        "methotrexate (rescue)",
+        "sulfasalazine (reduced absorption)"
+      ],
+      "pregnancy": "recommended (400 mcg/day at least 1 month pre-conception)"
+    },
+    {
+      "id": "ivermectin",
+      "name": "Ivermectin",
+      "generic": "ivermectin",
+      "brands": [
+        "Stromectol"
+      ],
+      "class": "Antiparasitic (avermectin)",
+      "routes": [
+        "oral",
+        "topical"
+      ],
+      "indications": [
+        "scabies",
+        "strongyloidiasis",
+        "onchocerciasis",
+        "rosacea (topical)"
+      ],
+      "dosage": "scabies 200 mcg/kg single dose (repeat after 7 days); strongyloidiasis 200 mcg/kg for 2 days",
+      "side_effects": [
+        "Mazzotti reaction (fever, rash, pruritus in onchocerciasis)",
+        "nausea",
+        "dizziness",
+        "diarrhoea"
+      ],
+      "contraindications": [
+        "Loa loa infection (encephalopathy risk)",
+        "pregnancy (limited data)",
+        "children under 15 kg"
+      ],
+      "interactions": [
+        "warfarin",
+        "CYP3A4 inhibitors (levels)",
+        "alcohol (caution)"
+      ],
+      "pregnancy": "use with caution (limited data)"
+    },
+    {
+      "id": "atropine",
+      "name": "Atropine",
+      "generic": "atropine sulfate",
+      "brands": [
+        "Atropen",
+        "Atropine injection"
+      ],
+      "class": "Antimuscarinic",
+      "routes": [
+        "IV",
+        "IM",
+        "ophthalmic"
+      ],
+      "indications": [
+        "symptomatic bradycardia",
+        "organophosphate poisoning",
+        "premedication",
+        "eye examination (mydriasis)"
+      ],
+      "dosage": "bradycardia: 500 mcg IV (up to 3 mg); organophosphate: 1-2 mg IV repeated; eye: 1 drop",
+      "side_effects": [
+        "dry mouth",
+        "blurred vision",
+        "tachycardia",
+        "urinary retention",
+        "confusion"
+      ],
+      "contraindications": [
+        "narrow-angle glaucoma",
+        "prostatic hypertrophy",
+        "tachyarrhythmia",
+        "myasthenia gravis"
+      ],
+      "interactions": [
+        "other anticholinergics (additive)",
+        "tricyclic antidepressants",
+        "antihistamines"
+      ],
+      "pregnancy": "use with caution"
+    },
+    {
+      "id": "epinephrine",
+      "name": "Epinephrine",
+      "generic": "adrenaline",
+      "brands": [
+        "EpiPen",
+        "Emerade"
+      ],
+      "class": "Adrenergic agonist (non-selective)",
+      "routes": [
+        "IM",
+        "IV",
+        "SC",
+        "inhaled"
+      ],
+      "indications": [
+        "anaphylaxis",
+        "cardiac arrest",
+        "severe croup (nebulised)",
+        "local anaesthetic adjunct"
+      ],
+      "dosage": "anaphylaxis: 0.5 mg IM (adult, 1:1000) into anterolateral thigh; cardiac arrest: 1 mg IV every 3-5 min",
+      "side_effects": [
+        "palpitations",
+        "tremor",
+        "anxiety",
+        "headache",
+        "hypertension",
+        "arrhythmias"
+      ],
+      "contraindications": [
+        "no absolute contraindications in anaphylaxis/cardiac arrest"
+      ],
+      "interactions": [
+        "beta blockers (antagonism, hypertension)",
+        "tricyclic antidepressants",
+        "MAOIs",
+        "halogenated anaesthetics"
+      ],
+      "pregnancy": "safe; drug of choice in anaphylaxis"
+    },
+    {
+      "id": "pseudoephedrine",
+      "name": "Pseudoephedrine",
+      "generic": "pseudoephedrine",
+      "brands": [
+        "Sudafed"
+      ],
+      "class": "Sympathomimetic decongestant",
+      "routes": [
+        "oral"
+      ],
+      "indications": [
+        "nasal congestion (cold, sinusitis, allergic rhinitis)"
+      ],
+      "dosage": "60 mg every 4-6 h (max 240 mg/day)",
+      "side_effects": [
+        "insomnia",
+        "restlessness",
+        "palpitations",
+        "hypertension",
+        "headache"
+      ],
+      "contraindications": [
+        "uncontrolled hypertension",
+        "severe coronary artery disease",
+        "hyperthyroidism",
+        "narrow-angle glaucoma",
+        "MAOI use"
+      ],
+      "interactions": [
+        "MAOIs (hypertensive crisis)",
+        "beta blockers",
+        "tricyclic antidepressants",
+        "digoxin"
+      ],
+      "pregnancy": "avoid in first trimester; use with caution (uterine vasoconstriction)"
+    }
+  ]
+}
